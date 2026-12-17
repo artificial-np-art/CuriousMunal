@@ -1,0 +1,3 @@
+/* Curious Munal theme for the comment box: Giscus light theme with the site's typeface */
+@import url("https://giscus.app/themes/light.css");
+main, main *, textarea, button, input { font-family: Cambria, Georgia, "Times New Roman", serif !important; }

@@ -1,0 +1,601 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- cm:seo -->
+<title>Foundations of Credit Rating Assessment | Curious Munal</title>
+<meta name="description" content="A professional assessment on credit rating concepts, financial analysis and credit judgement.">
+<link rel="canonical" href="https://artificial-np-art.github.io/CuriousMunal/credit-rating-quiz.html">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:site_name" content="Curious Munal">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Foundations of Credit Rating Assessment | Curious Munal">
+<meta property="og:description" content="A professional assessment on credit rating concepts, financial analysis and credit judgement.">
+<meta property="og:url" content="https://artificial-np-art.github.io/CuriousMunal/credit-rating-quiz.html">
+<meta property="og:image" content="https://artificial-np-art.github.io/CuriousMunal/assets/munal.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Foundations of Credit Rating Assessment | Curious Munal">
+<meta name="twitter:description" content="A professional assessment on credit rating concepts, financial analysis and credit judgement.">
+<meta name="twitter:image" content="https://artificial-np-art.github.io/CuriousMunal/assets/munal.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://artificial-np-art.github.io/CuriousMunal/"}, {"@type": "ListItem", "position": 2, "name": "Learning Centre", "item": "https://artificial-np-art.github.io/CuriousMunal/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Understanding Credit Rating", "item": "https://artificial-np-art.github.io/CuriousMunal/credit-rating.html"}, {"@type": "ListItem", "position": 4, "name": "Foundations of Credit Rating Assessment", "item": "https://artificial-np-art.github.io/CuriousMunal/credit-rating-quiz.html"}]}</script>
+<!-- /cm:seo -->
+<link rel="stylesheet" href="styles.css">
+<style>
+:root {
+  --green:#123b35;
+  --deep:#0b2926;
+  --cream:#f7f5ed;
+  --lime:#c6d86b;
+  --ink:#24332f;
+  --muted:#68756f;
+  --line:#dce3d9;
+  --white:#ffffff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--cream);color:var(--ink);
+  font-family:Cambria,Georgia,serif;line-height:1.6;
+}
+header{
+  background:var(--green);color:white;padding:2.375rem 1.25rem;
+}
+.header-inner,.container{max-width:62.5rem;margin:auto}
+.brand{font-size:0.875rem;letter-spacing:2px;color:var(--lime);font-weight:bold}
+header h1{font-size:clamp(1.75rem,5vw,2.6875rem);margin:0.75rem 0 0.3125rem}
+header p{max-width:45rem;color:#e1e9e3;margin:0}
+.container{padding:1.75rem 1.125rem 3.75rem}
+.panel{
+  background:white;border:1px solid var(--line);border-radius:0.75rem;
+  padding:1.5rem;margin-bottom:1.25rem;
+}
+h2{color:var(--green);margin-top:0}
+h3{color:var(--green)}
+.muted{color:var(--muted)}
+.small{font-size:0.875rem}
+.tag{
+  display:inline-block;background:#edf2df;color:var(--green);
+  padding:0.3125rem 0.6875rem;border-radius:1.25rem;font-size:0.8125rem;margin:3px 0.3125rem 3px 0;
+}
+button{
+  font-family:inherit;font-size:1rem;cursor:pointer;
+  border:1px solid var(--green);border-radius:0.4375rem;
+  padding:0.6875rem 1.125rem;background:white;color:var(--green);
+}
+button.primary{background:var(--green);color:white}
+button:disabled{opacity:.4;cursor:not-allowed}
+button:hover:not(:disabled){filter:brightness(.94)}
+.mode-buttons{display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:1.125rem}
+.progress-wrap{height:0.5625rem;background:#e9eee7;border-radius:0.625rem;overflow:hidden}
+.progress-bar{height:100%;width:0;background:var(--lime);transition:width .2s}
+.topline{display:flex;justify-content:space-between;gap:0.9375rem;flex-wrap:wrap;margin-bottom:0.75rem}
+.question-number{font-size:0.875rem;color:var(--muted)}
+.question-text{font-size:1.4375rem;line-height:1.35;margin:0.875rem 0 1.375rem}
+.options{display:grid;gap:0.6875rem}
+.option{
+  display:flex;align-items:flex-start;gap:0.75rem;padding:0.8125rem 0.9375rem;
+  border:1px solid var(--line);border-radius:0.5rem;cursor:pointer;
+  background:#fff;
+}
+.option:hover{border-color:var(--green);background:#fafbf7}
+.option input{margin-top:0.3125rem;accent-color:var(--green);transform:scale(1.15)}
+.option.selected{border-color:var(--green);background:#f1f5e8}
+.feedback{margin-top:1.25rem;padding:1rem;border-radius:0.5rem;display:none}
+.feedback.correct{display:block;background:#edf5e9;border-left:4px solid #4e8556}
+.feedback.incorrect{display:block;background:#fbefeb;border-left:4px solid #b96c54}
+.navigation{display:flex;justify-content:space-between;gap:0.625rem;margin-top:1.5625rem;flex-wrap:wrap}
+.question-nav{display:flex;flex-wrap:wrap;gap:0.4375rem;margin-top:1.125rem}
+.question-nav button{padding:0.375rem 0.625rem;font-size:0.8125rem;min-width:2.1875rem}
+.question-nav button.current{background:var(--green);color:white}
+.question-nav button.answered{border-color:#8da65a;background:#f0f4e4}
+.timer{font-weight:bold;color:var(--green);font-size:1.125rem}
+.result-score{font-size:3rem;color:var(--green);font-weight:bold}
+.result-row{padding:0.875rem 0;border-bottom:1px solid var(--line)}
+.result-row:last-child{border:0}
+.hidden{display:none!important}
+.notice{
+  background:#f1f4e9;border-left:4px solid var(--lime);
+  padding:0.8125rem 1rem;margin:1rem 0;border-radius:4px;
+}
+footer{text-align:center;color:var(--muted);padding:1.5625rem;font-size:0.875rem}
+@media(max-width:600px){
+  header{padding:1.75rem 1.125rem}
+  .panel{padding:1.125rem}
+  .question-text{font-size:1.25rem}
+  .navigation button{flex:1}
+}
+</style>
+<link rel="stylesheet" href="nyt.css">
+</head>
+
+<body>
+<!-- cm:header -->
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header><div class="wrap nav"><a class="brand" href="index.html" aria-label="Curious Munal, home"><img src="assets/Logo.svg" alt=""><span>Curious&nbsp;Munal<small>QUESTION. LEARN. UNDERSTAND.</small></span></a>
+<nav class="links" aria-label="Main"><a href="risk-journal.html">The Risk Journal</a><a href="credit-rating.html" class="active">Credit Rating</a><a href="credit-risk.html">Credit Risk</a><a href="microeconomics.html">Microeconomics</a><a href="learn.html">Learning Centre</a><div class="dd"><a href="practice.html">Knowledge Hub</a><div class="dd-menu"><a href="quizzes.html">Quizzes</a><a href="tools.html">Calculators</a><a href="case-studies.html">Case studies</a><a href="glossary.html">Glossary</a></div></div><a href="nepal-finance.html">Nepal</a><a href="about.html">About</a></nav>
+<button class="menu" aria-label="Menu" aria-expanded="false">☰</button></div></header>
+<!-- /cm:header --><section class="page-hero"><div class="wrap"><div class="kicker">Professional assessment</div><h1 class="page-title">Foundations of Credit Rating</h1><p>Concepts, financial analysis and credit judgement.</p></div></section>
+
+<main id="main-content" class="container"><figure class="cm-banner cm-lead"><img src="assets/quizzes.webp" alt="Pen sketch of a quiz on a clipboard with a stopwatch and certificates" width="1000" height="562"><figcaption>Test your understanding with quizzes and questions.</figcaption></figure>
+
+<section id="welcome" class="panel">
+  <span class="tag">Professional level</span>
+  <span class="tag">20 questions</span>
+  <span class="tag">Agency-neutral</span>
+  <h2>Test your understanding</h2>
+  <p>
+    This assessment evaluates your understanding of credit rating principles,
+    financial risk, analytical interpretation and professional judgement.
+    It is designed for credit analysts, bankers, finance professionals,
+    students and other interested readers.
+  </p>
+  <div class="notice">
+    <strong>Important:</strong> Questions are based on general credit analysis
+    principles. They do not reproduce or represent the proprietary methodology
+    of any particular rating agency.
+  </div>
+  <h3>Assessment structure</h3>
+  <p class="muted">
+    Conceptual understanding · Analytical interpretation · Numerical analysis ·
+    Practical credit judgement
+  </p>
+  <h3>Choose your mode</h3>
+  <div class="mode-buttons">
+    <button class="primary" onclick="startQuiz('practice')">Practice mode</button>
+    <button onclick="startQuiz('exam')">Examination mode</button>
+  </div>
+  <p class="small muted">
+    Practice mode provides immediate explanations. Examination mode has a
+    30-minute time limit and reveals explanations after submission.
+  </p>
+</section>
+
+<section id="assessment" class="panel hidden">
+  <div class="topline">
+    <div>
+      <span class="tag" id="modeTag"></span>
+      <div class="question-number" id="questionCount"></div>
+    </div>
+    <div class="timer hidden" id="timer">30:00</div>
+  </div>
+
+  <div class="progress-wrap"><div class="progress-bar" id="progress"></div></div>
+
+  <div class="question-text" id="questionText"></div>
+  <div class="small muted" id="questionInstruction"></div>
+  <div class="options" id="options"></div>
+
+  <div class="feedback" id="feedback">
+    <strong id="feedbackTitle"></strong>
+    <p id="feedbackText"></p>
+  </div>
+
+  <div class="navigation">
+    <button id="previousBtn" onclick="moveQuestion(-1)">Previous</button>
+    <button class="primary" id="nextBtn" onclick="moveQuestion(1)">Next</button>
+    <button class="primary hidden" id="submitBtn" onclick="submitQuiz(false)">Submit assessment</button>
+  </div>
+
+  <div class="question-nav" id="questionNav"></div>
+  <p class="small muted" id="answerStatus"></p>
+</section>
+
+<section id="results" class="panel hidden">
+  <span class="tag">Assessment completed</span>
+  <h2>Your results</h2>
+  <div class="result-score" id="score"></div>
+  <p id="resultMessage"></p>
+  <div class="result-row"><strong>Correct answers:</strong> <span id="correctCount"></span></div>
+  <div class="result-row"><strong>Incorrect or unanswered:</strong> <span id="incorrectCount"></span></div>
+  <div class="result-row"><strong>Mode:</strong> <span id="resultMode"></span></div>
+  <h3>Review and explanations</h3>
+  <div id="review"></div>
+  <div class="mode-buttons">
+    <button class="primary" onclick="startQuiz('practice')">Try practice mode again</button>
+    <button onclick="location.reload()">Return to start</button>
+  </div>
+</section>
+
+</main>
+
+<!-- cm:footer -->
+<footer class="footer"><div class="wrap">
+<div class="cm-foot-grid"><div class="cm-foot-about"><a class="brand" href="index.html"><img src="assets/Logo.svg" alt=""><span>Curious&nbsp;Munal<small class="footer-tagline">QUESTION. LEARN. UNDERSTAND.</small></span></a><p>An independent learning and knowledge platform exploring finance, credit risk, credit rating and economics.</p></div><nav aria-label="Read"><h2>Read</h2><a href="risk-journal.html">The Risk Journal</a><a href="research.html">Research and analysis</a><a href="markets.html">Markets</a><a href="nepal-finance.html">Nepal finance</a></nav><nav aria-label="Learn"><h2>Learn</h2><a href="learn.html">Learning Centre</a><a href="credit-rating.html">Credit Rating</a><a href="credit-risk.html">Credit Risk</a><a href="microeconomics.html">Microeconomics</a></nav><nav aria-label="Knowledge Hub"><h2>Knowledge Hub</h2><a href="quizzes.html">Quizzes</a><a href="tools.html">Calculators</a><a href="case-studies.html">Case studies</a><a href="glossary.html">Glossary</a></nav><nav aria-label="Curious Munal"><h2>Curious Munal</h2><a href="about.html">About</a><a href="contact.html">Contact</a><a href="search.html">Search</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></nav></div>
+<div class="footer-bottom"><span>© <span data-year>2026</span> Curious Munal. Educational content only, not investment, legal or credit-rating advice.</span><span class="visitor-pill">Visitors: <strong data-visitor-count>—</strong></span></div>
+</div></footer>
+<!-- /cm:footer -->
+
+<script>
+const questions = [
+{
+ q:"Which statement best describes the purpose of a credit rating?",
+ o:[
+  "To guarantee that a borrower will repay every obligation on time",
+  "To express an independent opinion on relative credit risk",
+  "To determine the market price of a debt instrument",
+  "To recommend whether investors should purchase a security"
+ ],
+ a:1,
+ e:"A credit rating expresses an opinion about credit risk, particularly the relative likelihood of timely payment of financial obligations. It is not a guarantee, price forecast or investment recommendation."
+},
+{
+ q:"What is the principal distinction between an issuer rating and an instrument rating?",
+ o:[
+  "An issuer rating assesses the entity's overall creditworthiness, while an instrument rating considers the credit risk of a specific obligation",
+  "An issuer rating applies only to banks, while an instrument rating applies only to companies",
+  "An issuer rating measures profitability, while an instrument rating measures liquidity only",
+  "There is no meaningful distinction between them"
+ ],
+ a:0,
+ e:"An issuer rating focuses on the entity's overall credit profile. An instrument rating may additionally reflect instrument-specific features such as seniority, security, guarantees and structural subordination."
+},
+{
+ q:"True or False: A high credit rating guarantees that the borrower cannot default.",
+ o:["True","False"],
+ a:1,
+ e:"False. A rating is an opinion based on available information and an analytical assessment. Even highly rated entities can experience unexpected deterioration and default."
+},
+{
+ q:"Which of the following may be relevant to an instrument-specific credit assessment? Select all that apply.",
+ o:[
+  "Seniority of the obligation",
+  "Security and collateral arrangements",
+  "Guarantees and structural support",
+  "The colour of the issuer's corporate logo"
+ ],
+ a:[0,1,2],
+ e:"Seniority, security, guarantees and structural features can affect expected recovery and the relative risk of a particular instrument. Branding has no analytical relevance."
+},
+{
+ q:"A secured loan should automatically receive a stronger credit assessment than every unsecured obligation of the same issuer. Is this correct?",
+ o:["Yes","No"],
+ a:1,
+ e:"No. Security may improve recovery prospects, but its effectiveness depends on enforceability, valuation, ranking, asset liquidity and other factors. Security does not eliminate default risk."
+},
+{
+ q:"A company has stable annual revenue but highly volatile operating cash flows. What is the most appropriate analytical response?",
+ o:[
+  "Treat the company as low risk because revenue is stable",
+  "Examine cash conversion, working capital, capital expenditure and debt servicing capacity",
+  "Ignore cash flows if accounting profit is positive",
+  "Assume the volatility will disappear in the next financial year"
+ ],
+ a:1,
+ e:"Revenue and accounting profit do not necessarily translate into cash. Analysts should understand cash conversion, working capital requirements, capital expenditure and the timing of debt obligations."
+},
+{
+ q:"Which statement best describes liquidity risk?",
+ o:[
+  "The possibility that an entity cannot meet obligations when they fall due",
+  "The possibility that an entity earns a lower profit margin",
+  "The possibility that the market value of equity increases",
+  "The possibility that an entity pays tax earlier than expected"
+ ],
+ a:0,
+ e:"Liquidity risk concerns the availability and timing of cash to meet obligations as they fall due. A business can be profitable and still face liquidity stress."
+},
+{
+ q:"Why is industry risk relevant to credit analysis?",
+ o:[
+  "All companies in the same industry have identical credit risk",
+  "Industry conditions can affect demand, margins, competition, regulation and cash-flow stability",
+  "Industry risk replaces the need to analyse the borrower",
+  "Industry risk matters only when a company reports losses"
+ ],
+ a:1,
+ e:"Industry conditions influence the operating environment and can affect a borrower's ability to generate sustainable cash flows. The entity's own competitive position and resilience must also be assessed."
+},
+{
+ q:"What is information asymmetry in the context of credit markets?",
+ o:[
+  "All market participants have exactly the same information",
+  "Borrowers and lenders may possess different levels of information about credit risk",
+  "Financial statements are always incorrect",
+  "Credit ratings remove every information gap"
+ ],
+ a:1,
+ e:"Borrowers generally know more about their own operations and financial position than external lenders or investors. Independent analysis can help reduce, but cannot eliminate, this information gap."
+},
+{
+ q:"An analyst finds that reported profits have improved, but operating cash flow has weakened substantially. What should the analyst do?",
+ o:[
+  "Accept the profit improvement without further review",
+  "Investigate the reasons for the divergence and assess its sustainability",
+  "Automatically recommend an upgrade",
+  "Exclude cash flow from the assessment"
+ ],
+ a:1,
+ e:"A divergence between profit and cash flow may reflect working capital absorption, non-cash income, aggressive revenue recognition or other factors. The analyst should investigate before reaching a conclusion."
+},
+{
+ q:"A company reports EBITDA of NPR 80 million and annual interest expense of NPR 30 million. What is its EBITDA interest coverage?",
+ o:["1.67 times","2.00 times","2.67 times","3.67 times"],
+ a:2,
+ e:"EBITDA interest coverage = EBITDA ÷ interest expense = 80 ÷ 30 = 2.67 times. This is a simplified measure; analysts should also consider cash taxes, capital expenditure and principal repayments."
+},
+{
+ q:"A company has total debt of NPR 240 million and shareholders' equity of NPR 120 million. What is its debt-to-equity ratio?",
+ o:["0.5 times","1.0 times","2.0 times","3.0 times"],
+ a:2,
+ e:"Debt-to-equity = total debt ÷ shareholders' equity = 240 ÷ 120 = 2.0 times. The definition of debt and treatment of equity adjustments should be consistent with the analytical purpose."
+},
+{
+ q:"A borrower generates NPR 60 million of cash available for debt service. Its scheduled principal and interest payments total NPR 50 million. What is its debt service coverage ratio?",
+ o:["0.83 times","1.00 times","1.20 times","1.50 times"],
+ a:2,
+ e:"DSCR = cash available for debt service ÷ total debt service = 60 ÷ 50 = 1.20 times. This indicates a 20% coverage cushion under the assumptions used."
+},
+{
+ q:"A company has total debt of NPR 240 million and EBITDA of NPR 80 million. What is its debt-to-EBITDA ratio?",
+ o:["1.5 times","2.0 times","3.0 times","4.0 times"],
+ a:2,
+ e:"Debt-to-EBITDA = 240 ÷ 80 = 3.0 times. It is a leverage indicator, not a literal estimate of the time required to repay debt."
+},
+{
+ q:"A company reports EBITDA of NPR 80 million and interest expense of NPR 30 million. If EBITDA declines by 40% and interest expense remains unchanged, what will EBITDA interest coverage become?",
+ o:["1.07 times","1.60 times","2.00 times","2.67 times"],
+ a:1,
+ e:"Revised EBITDA = 80 × 60% = NPR 48 million. Coverage = 48 ÷ 30 = 1.60 times. The exercise illustrates the sensitivity of debt-servicing indicators to operating deterioration."
+},
+{
+ q:"A hydropower project is nearing completion, but cost overruns have emerged and committed funding is insufficient to cover the remaining expenditure. What is the most relevant credit concern?",
+ o:[
+  "Only the historical profitability of the project sponsor",
+  "Completion risk, additional funding requirements and the possibility of delayed commercial operations",
+  "The project's original name and branding",
+  "Only the number of employees at the project site"
+ ],
+ a:1,
+ e:"A project nearing completion can still face material completion and funding risks. Delayed commissioning may postpone revenue generation while increasing financing costs and liquidity pressure."
+},
+{
+ q:"A manufacturing company reports rising sales but a significant increase in inventory and receivables. What should an analyst examine?",
+ o:[
+  "Only the growth in reported revenue",
+  "Working capital efficiency, collection periods, inventory quality and operating cash conversion",
+  "Only the company's dividend policy",
+  "Whether the company has changed its logo"
+ ],
+ a:1,
+ e:"Rapid growth in inventory and receivables can absorb cash and increase funding requirements. Analysts should assess collection quality, inventory movement, supplier terms and cash conversion."
+},
+{
+ q:"During a rating committee discussion, an analyst presents a recommendation but cannot adequately explain the key downside risks. What is the most appropriate response?",
+ o:[
+  "Approve the recommendation to avoid delay",
+  "Challenge the assumptions, request supporting analysis and ensure the downside risks are properly considered",
+  "Remove all negative information from the report",
+  "Allow the business development team to determine the rating"
+ ],
+ a:1,
+ e:"A sound committee process should challenge assumptions, consider contrary evidence and ensure the rationale is supported. Analytical independence and documented reasoning are essential."
+},
+{
+ q:"A company repeatedly fails to provide information required for surveillance. What should the rating analyst do?",
+ o:[
+  "Assume that the previous financial position remains unchanged",
+  "Assess the information gap, pursue appropriate follow-up and apply the relevant published surveillance and disclosure procedures",
+  "Automatically upgrade the rating",
+  "Ignore the issue because no default has occurred"
+ ],
+ a:1,
+ e:"Missing information can create uncertainty and weaken the basis for an assessment. Analysts should document the limitation, pursue information and follow applicable agency procedures and regulatory requirements."
+},
+{
+ q:"A borrower experiences sustained deterioration in cash flow, rising leverage and weakening debt-servicing capacity. What is the most appropriate analytical approach?",
+ o:[
+  "Consider the deterioration in isolation from all other factors",
+  "Assess the severity, persistence, liquidity implications and likely effect on creditworthiness",
+  "Wait until an actual payment default occurs before reviewing the credit profile",
+  "Focus only on the borrower's historical rating"
+ ],
+ a:1,
+ e:"A credit assessment should be forward-looking. Sustained deterioration in cash generation, leverage and debt-servicing capacity may indicate increasing credit risk and warrants timely analytical review."
+}
+];
+
+let mode="practice";
+let quiz=[];
+let current=0;
+let answers={};
+let submitted=false;
+let timerInterval=null;
+let secondsLeft=1800;
+
+const $=id=>document.getElementById(id);
+
+function startQuiz(selectedMode){
+  mode=selectedMode;
+  quiz=questions.map((q,i)=>({...q,originalIndex:i}));
+  for(let i=quiz.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [quiz[i],quiz[j]]=[quiz[j],quiz[i]];
+  }
+  current=0;
+  answers={};
+  submitted=false;
+  secondsLeft=1800;
+
+  $("welcome").classList.add("hidden");
+  $("results").classList.add("hidden");
+  $("assessment").classList.remove("hidden");
+  $("modeTag").textContent=mode==="practice"?"Practice mode":"Examination mode";
+  $("timer").classList.toggle("hidden",mode!=="exam");
+  $("submitBtn").classList.toggle("hidden",mode!=="exam");
+  $("nextBtn").classList.toggle("hidden",mode==="exam" && false);
+  buildNavigation();
+  renderQuestion();
+
+  if(timerInterval)clearInterval(timerInterval);
+  if(mode==="exam"){
+    updateTimer();
+    timerInterval=setInterval(()=>{
+      secondsLeft--;
+      updateTimer();
+      if(secondsLeft<=0)submitQuiz(true);
+    },1000);
+  }
+}
+
+function updateTimer(){
+  const m=Math.floor(secondsLeft/60);
+  const s=secondsLeft%60;
+  $("timer").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");
+  if(secondsLeft<=300)$("timer").style.color="#b44b36";
+}
+
+function buildNavigation(){
+  $("questionNav").innerHTML="";
+  quiz.forEach((q,i)=>{
+    const b=document.createElement("button");
+    b.textContent=i+1;
+    b.id="nav"+i;
+    b.onclick=()=>{current=i;renderQuestion()};
+    $("questionNav").appendChild(b);
+  });
+}
+
+function isAnswered(i){
+  const answer=answers[i];
+  return Array.isArray(answer)?answer.length>0:answer!==undefined;
+}
+
+function renderQuestion(){
+  const q=quiz[current];
+  $("questionCount").textContent="Question "+(current+1)+" of "+quiz.length;
+  $("progress").style.width=((current+1)/quiz.length*100)+"%";
+  $("questionText").textContent=q.q;
+  $("questionInstruction").textContent=Array.isArray(q.a)
+    ?"Select all applicable answers."
+    :"Select one answer.";
+  $("options").innerHTML="";
+  $("feedback").className="feedback";
+
+  q.o.forEach((option,i)=>{
+    const label=document.createElement("label");
+    label.className="option";
+    const input=document.createElement("input");
+    input.type=Array.isArray(q.a)?"checkbox":"radio";
+    input.name="answer";
+    input.value=i;
+    const selected=answers[current];
+    input.checked=Array.isArray(selected)?selected.includes(i):selected===i;
+    if(input.checked)label.classList.add("selected");
+    input.disabled=submitted;
+    input.onchange=()=>saveAnswer(i,input.checked);
+    const span=document.createElement("span");
+    span.textContent=option;
+    label.append(input,span);
+    $("options").appendChild(label);
+  });
+
+  if(mode==="practice" && isAnswered(current))showFeedback();
+  $("previousBtn").disabled=current===0;
+  $("nextBtn").disabled=current===quiz.length-1;
+  $("submitBtn").disabled=submitted;
+  $("answerStatus").textContent=
+    Object.keys(answers).length+" of "+quiz.length+" questions answered.";
+
+  quiz.forEach((q,i)=>{
+    const b=$("nav"+i);
+    b.className="";
+    if(isAnswered(i))b.classList.add("answered");
+    if(i===current)b.classList.add("current");
+  });
+}
+
+function saveAnswer(index,checked){
+  if(submitted)return;
+  const q=quiz[current];
+  if(Array.isArray(q.a)){
+    let selected=Array.isArray(answers[current])?[...answers[current]]:[];
+    if(checked && !selected.includes(index))selected.push(index);
+    if(!checked)selected=selected.filter(x=>x!==index);
+    answers[current]=selected.sort();
+  }else{
+    answers[current]=index;
+  }
+  renderQuestion();
+}
+
+function showFeedback(){
+  const q=quiz[current];
+  const correct=checkAnswer(current);
+  $("feedback").className="feedback "+(correct?"correct":"incorrect");
+  $("feedbackTitle").textContent=correct?"Correct":"Not quite";
+  $("feedbackText").textContent=q.e;
+}
+
+function checkAnswer(i){
+  const q=quiz[i];
+  const given=answers[i];
+  if(given===undefined)return false;
+  if(Array.isArray(q.a)){
+    if(!Array.isArray(given))return false;
+    return q.a.length===given.length && q.a.every(x=>given.includes(x));
+  }
+  return given===q.a;
+}
+
+function moveQuestion(direction){
+  current=Math.max(0,Math.min(quiz.length-1,current+direction));
+  renderQuestion();
+}
+
+function submitQuiz(timeUp){
+  if(submitted)return;
+  if(!timeUp){
+    const unanswered=quiz.filter((q,i)=>!isAnswered(i)).length;
+    if(unanswered>0 && !confirm("You have "+unanswered+" unanswered question(s). Submit anyway?"))return;
+  }
+  submitted=true;
+  if(timerInterval)clearInterval(timerInterval);
+
+  let correct=0;
+  quiz.forEach((q,i)=>{if(checkAnswer(i))correct++});
+  const percent=Math.round(correct/quiz.length*100);
+
+  $("assessment").classList.add("hidden");
+  $("results").classList.remove("hidden");
+  $("score").textContent=percent+"%";
+  $("correctCount").textContent=correct+" / "+quiz.length;
+  $("incorrectCount").textContent=(quiz.length-correct)+" / "+quiz.length;
+  $("resultMode").textContent=mode==="exam"?"Examination mode":"Practice mode";
+
+  $("resultMessage").textContent=
+    percent>=85?"Strong performance. You have demonstrated a sound understanding of the concepts assessed.":
+    percent>=70?"Good effort. Review the explanations to strengthen your understanding.":
+    percent>=50?"A developing understanding. Revisit the concepts and numerical interpretations.":
+    "Further study is recommended. Review the explanations and attempt the assessment again.";
+
+  $("review").innerHTML="";
+  quiz.forEach((q,i)=>{
+    const correctAnswer=Array.isArray(q.a)
+      ?q.a.map(x=>q.o[x]).join("; ")
+      :q.o[q.a];
+    const given=answers[i]===undefined?"Not answered":
+      (Array.isArray(answers[i])?answers[i].map(x=>q.o[x]).join("; "):q.o[answers[i]]);
+    const item=document.createElement("div");
+    item.className="result-row";
+    const heading=document.createElement("h3");
+    heading.textContent=(i+1)+". "+q.q;
+    const yourAnswer=document.createElement("p");
+    yourAnswer.textContent="Your answer: "+given;
+    const answer=document.createElement("p");
+    answer.textContent="Correct answer: "+correctAnswer;
+    const explanation=document.createElement("p");
+    explanation.className="muted";
+    explanation.textContent=q.e;
+    const status=document.createElement("strong");
+    status.textContent=checkAnswer(i)?"✓ Correct":"✗ Incorrect or unanswered";
+    status.style.color=checkAnswer(i)?"#3d7946":"#a64e3b";
+    item.append(heading,status,yourAnswer,answer,explanation);
+    $("review").appendChild(item);
+  });
+}
+</script>
+<script src="config.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

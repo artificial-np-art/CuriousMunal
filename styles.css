@@ -1,0 +1,1804 @@
+
+/* =====================================================
+   CURIOUS MUNAL — GLOBAL EDITORIAL STYLESHEET
+   Design direction: Clean newspaper-inspired editorial
+   Typography: Georgia throughout
+===================================================== */
+
+
+/* =====================================================
+   1. DESIGN VARIABLES
+===================================================== */
+
+:root {
+    --ink: #171717;
+    --deep: #202020;
+    --green: #345d59;
+    --green-dark: #263f3b;
+    --paper: #ffffff;
+    --soft: #f5f5f3;
+    --muted: #696969;
+    --line: #d9d9d9;
+    --gold: #a7864d;
+
+    --max: 73.75rem;
+    --radius: 2px;
+    --shadow: none;
+}
+
+
+/* =====================================================
+   2. GLOBAL FOUNDATION AND TYPOGRAPHY
+===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1rem;
+    line-height: 1.7;
+    font-weight: 400;
+    overflow-x: hidden;
+}
+
+/* One consistent font throughout the website */
+
+body,
+body *:not(svg):not(path):not(i) {
+    font-family: var(--serif) !important;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--ink);
+    font-weight: 700;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.wrap {
+    width: min(var(--max), calc(100% - 3rem));
+    margin-inline: auto;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+
+/* =====================================================
+   3. TOP INFORMATION BAR
+===================================================== */
+
+.topbar {
+    background: var(--deep);
+    color: #eeeeea;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    letter-spacing: .02em;
+}
+
+.topbar .wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem 0;
+}
+
+.topbar a {
+    color: #d8e5dc;
+}
+
+
+/* =====================================================
+   4. WEBSITE HEADER AND NAVIGATION
+===================================================== */
+
+header {
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid var(--line);
+}
+
+.nav {
+    min-height: 4.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.375rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.6875rem;
+    font-size: 1.6875rem;
+    font-weight: 700;
+    letter-spacing: -.04em;
+    line-height: 1.1;
+}
+
+.brand img {
+    width: 2.6875rem;
+    height: 2.6875rem;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+.brand small {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.75rem;
+    letter-spacing: .12em;
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #383838;
+}
+
+.links a {
+    padding: 1.625rem 0 1.4375rem;
+    border-bottom: 2px solid transparent;
+}
+
+.links a:hover,
+.links a.active {
+    color: var(--green);
+    border-bottom-color: var(--green);
+}
+
+.nav-cta,
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: 1px solid #222222;
+    border-radius: 2px;
+    padding: 0.75rem 1.125rem;
+    background: #222222;
+    color: #ffffff;
+    font-size: 1.0625rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.nav-cta:hover,
+.btn:hover {
+    background: var(--green);
+    border-color: var(--green);
+}
+
+.btn.primary {
+    background: var(--green);
+    border-color: var(--green);
+    color: #ffffff;
+}
+
+.menu {
+    display: none;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    padding: 0.5625rem 0.75rem;
+    color: var(--ink);
+}
+
+
+/* =====================================================
+   5. EDITORIAL MASTHEAD
+===================================================== */
+
+.editorial-masthead {
+    max-width: 68.75rem;
+    margin: 0 auto;
+    padding: 1.875rem 1.5rem 1.25rem;
+    text-align: center;
+}
+
+.editorial-brand {
+    font-size: 1.8125rem;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    color: var(--ink);
+}
+
+.editorial-tagline {
+    margin-top: 0.3125rem;
+    font-size: 0.625rem;
+    letter-spacing: 2px;
+    color: #666666;
+}
+
+.editorial-masthead-rule {
+    border: 0;
+    border-top: 4px solid #222222;
+    margin: 1.25rem 0 0;
+}
+
+
+/* =====================================================
+   6. EDITORIAL LABELS AND BREADCRUMBS
+===================================================== */
+
+.eyebrow,
+.kicker,
+.editorial-category {
+    font-size: 0.75rem;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    color: var(--green);
+    font-weight: 700;
+}
+
+.crumb,
+.editorial-crumb {
+    font-size: 0.75rem;
+    color: #777777;
+    margin-bottom: 0.9375rem;
+}
+
+.crumb a,
+.editorial-crumb a {
+    color: #555555;
+}
+
+.crumb a:hover,
+.editorial-crumb a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   7. HOMEPAGE HERO
+===================================================== */
+
+.hero {
+    background: #ffffff;
+    color: var(--ink);
+    padding: 5.3125rem 0 5.625rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.35fr .65fr;
+    gap: 3.4375rem;
+    align-items: center;
+}
+
+.hero .eyebrow {
+    color: var(--green);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 1.375rem;
+}
+
+.hero h1 {
+    color: var(--ink);
+    font-size: clamp(2.875rem, 6vw, 4.25rem);
+    line-height: 1.08;
+    letter-spacing: -1.8px;
+    margin: 0 0 1.5625rem;
+    font-weight: 400;
+}
+
+.hero h1 em {
+    font-style: normal;
+    color: var(--green);
+    font-weight: 400;
+}
+
+/* Main hero paragraph only */
+
+.hero-grid > div:first-child > p:not([style]) {
+    max-width: 40.625rem;
+    color: #555555;
+    font-size: 1.1875rem;
+    line-height: 1.8;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 0.875rem;
+    flex-wrap: wrap;
+    margin-top: 1.75rem;
+}
+
+.hero-actions .btn {
+    font-size: 1.0625rem;
+    font-weight: 700;
+    padding: 1rem 1.6875rem;
+    min-height: 3.375rem;
+}
+
+.hero-actions .btn.primary {
+    background: var(--green-dark);
+    border-color: var(--green-dark);
+    color: #ffffff;
+}
+
+.hero-art {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-art img {
+    display: block;
+    width: 100%;
+    max-width: 18.75rem;
+    height: auto;
+    object-fit: contain;
+    border-radius: 2px;
+    box-shadow: none;
+}
+
+
+/* =====================================================
+   8. GENERAL PAGE HEADERS
+===================================================== */
+
+.page-hero {
+    padding: 2.375rem 0 2rem;
+    background: #ffffff;
+    color: var(--ink);
+    border-bottom: 1px solid var(--line);
+}
+
+.page-hero .page-title {
+    max-width: 59.375rem;
+    margin: 0.5rem 0 0.9375rem;
+    font-size: clamp(2.25rem, 5vw, 3.625rem);
+    line-height: 1.1;
+    letter-spacing: -1.3px;
+}
+
+.page-hero p {
+    max-width: 47.5rem;
+    color: #555555;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+}
+
+
+/* =====================================================
+   9. GENERAL SECTIONS AND SECTION HEADINGS
+===================================================== */
+
+.section {
+    padding: 4.0625rem 0;
+    background: #ffffff;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 1.5625rem;
+    margin-bottom: 2rem;
+    padding-bottom: 0.8125rem;
+    border-bottom: 1px solid #222222;
+}
+
+.section-head .kicker {
+    color: var(--green);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+}
+
+.section-head h2,
+.section h2 {
+    font-size: clamp(1.875rem, 3.5vw, 2.4375rem);
+    line-height: 1.25;
+    letter-spacing: -.6px;
+}
+
+.section-head h2 {
+    margin: 0.4375rem 0 0;
+    font-weight: 400;
+}
+
+.section-head > p {
+    max-width: 26.875rem;
+    color: #555555;
+    font-size: 1rem;
+    line-height: 1.75;
+    margin-bottom: 0;
+}
+
+
+/* =====================================================
+   10. GENERAL CONTENT GRIDS AND CARDS
+===================================================== */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0 1.625rem;
+}
+
+.card {
+    background: transparent;
+    border: 0;
+    border-top: 1px solid var(--line);
+    border-radius: 0;
+    padding: 1.1875rem 0;
+    transition: none;
+}
+
+.card:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.card .num {
+    font-size: 0.75rem;
+    color: #777777;
+    font-weight: 700;
+    letter-spacing: .12em;
+}
+
+.card h3 {
+    margin: 0.625rem 0 0.5625rem;
+    font-size: 1.4375rem;
+    line-height: 1.3;
+    font-weight: 400;
+}
+
+.card p {
+    margin: 0;
+    color: #555555;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.card .go {
+    display: inline-block;
+    margin-top: 0.9375rem;
+    color: var(--green);
+    font-size: 0.9375rem;
+    font-weight: 700;
+}
+
+.card .go:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   11. HOMEPAGE — KNOWLEDGE AREAS
+===================================================== */
+
+.focus-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 2.25rem;
+    border-top: 1px solid #222222;
+}
+
+.focus-card {
+    display: block;
+    background: #ffffff;
+    border: none;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    box-shadow: none;
+    padding: 1.875rem 0.625rem 2rem 0;
+    color: var(--ink);
+    transition: none;
+}
+
+.focus-card:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.focus-number {
+    color: var(--green);
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+}
+
+.focus-card h3 {
+    color: var(--ink);
+    font-size: 1.6875rem;
+    font-weight: 400;
+    line-height: 1.3;
+    margin: 1rem 0 0.75rem;
+}
+
+.focus-card p {
+    color: #555555;
+    font-size: 1.0625rem;
+    line-height: 1.75;
+}
+
+.focus-card .go {
+    color: var(--green);
+    font-size: 0.9375rem;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   12. HOMEPAGE — PRACTICE SECTION
+===================================================== */
+
+.band {
+    background: #fafafa;
+}
+
+.practice-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    border-top: 1px solid #222222;
+    border-bottom: 1px solid var(--line);
+}
+
+.practice-grid .card {
+    background: transparent;
+    border: none;
+    border-right: 1px solid var(--line);
+    border-radius: 0;
+    box-shadow: none;
+    padding: 1.75rem 1.5625rem 1.875rem 0;
+    margin: 0;
+}
+
+.practice-grid .card:not(:first-child) {
+    padding-left: 1.5625rem;
+}
+
+.practice-grid .card:last-child {
+    border-right: none;
+}
+
+.practice-grid .card:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.practice-grid .num {
+    color: var(--green);
+    font-size: 0.75rem;
+    letter-spacing: 1.3px;
+}
+
+.practice-grid .card h3 {
+    color: var(--ink);
+    font-size: 1.4375rem;
+    font-weight: 400;
+    line-height: 1.35;
+    margin: 1rem 0 0.75rem;
+}
+
+.practice-grid .card p {
+    color: #555555;
+    font-size: 1rem;
+    line-height: 1.75;
+}
+
+.practice-grid .card .go {
+    color: var(--green);
+    font-size: 0.9375rem;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   13. HOMEPAGE — PHILOSOPHY SECTION
+===================================================== */
+
+.dark {
+    background: #ffffff;
+    color: var(--ink);
+    border-top: 1px solid #222222;
+    border-bottom: 1px solid var(--line);
+}
+
+.dark h2,
+.dark h3 {
+    color: var(--ink);
+}
+
+.dark p {
+    color: #555555;
+}
+
+.dark .kicker {
+    color: var(--green);
+}
+
+.dark .home-note {
+    max-width: 53.125rem;
+    padding: 1.875rem 0;
+    margin: auto;
+    text-align: center;
+}
+
+.dark .home-note .kicker {
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.dark .page-title {
+    color: var(--ink);
+    font-size: clamp(2.125rem, 4.5vw, 3rem);
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 1.25rem 0;
+}
+
+.dark .home-note p {
+    max-width: 40.625rem;
+    margin: 1rem auto 1.5rem;
+    color: #555555;
+    font-size: 1.125rem;
+    line-height: 1.8;
+}
+
+.dark .home-note .btn {
+    border-radius: 2px;
+    box-shadow: none;
+}
+
+
+/* =====================================================
+   14. EDITORIAL ARTICLE BODY
+===================================================== */
+
+.prose {
+    max-width: 51.25rem;
+}
+
+.section .prose {
+    max-width: 45rem;
+    margin-inline: auto;
+    font-size: 1.125rem;
+    line-height: 1.78;
+    color: #262626;
+}
+
+.prose p {
+    margin-bottom: 1.25rem;
+    color: #333333;
+}
+
+.prose h2 {
+    margin: 3.25rem 0 1.125rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    font-size: 1.875rem;
+    line-height: 1.25;
+    letter-spacing: -.5px;
+}
+
+.prose h3 {
+    margin: 1.875rem 0 0.8125rem;
+    font-size: 1.375rem;
+    line-height: 1.35;
+}
+
+.prose li {
+    color: #333333;
+    margin-bottom: 0.625rem;
+    line-height: 1.7;
+}
+
+.prose ul,
+.prose ol {
+    padding-left: 1.625rem;
+    margin: 0.9375rem 0 1.5625rem;
+}
+
+.prose a {
+    color: var(--green);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.prose figure.card {
+    margin: 2.1875rem 0;
+    padding: 1.375rem;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    box-shadow: none;
+}
+
+
+/* =====================================================
+   15. EDITORIAL OPENING PARAGRAPH
+===================================================== */
+
+.opening-paragraph {
+    font-size: 1.375rem;
+    line-height: 1.65;
+    color: #222222;
+}
+
+.opening-paragraph:first-letter {
+    float: left;
+    font-size: 4.25rem;
+    line-height: .85;
+    padding: 0.5rem 0.5625rem 0 0;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   16. EDITORIAL PULL QUOTES
+===================================================== */
+
+.editorial-quote {
+    margin: 2.5rem 0;
+    padding: 1.375rem 0 1.375rem 1.625rem;
+    border-left: 3px solid #252525;
+    font-size: 1.625rem;
+    line-height: 1.45;
+    font-style: italic;
+    color: #303030;
+}
+
+.editorial-quote small {
+    display: block;
+    margin-top: 0.8125rem;
+    font-size: 0.75rem;
+    font-style: normal;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #777777;
+}
+
+
+/* =====================================================
+   17. FEATURED JOURNAL AND RESEARCH ITEMS
+===================================================== */
+
+.journal-featured {
+    padding: 1.6875rem 1.875rem;
+    margin: 1.5rem 0 1.875rem;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--gold);
+    border-radius: 2px;
+    background: var(--soft);
+    box-shadow: none;
+}
+
+.journal-featured .kicker {
+    color: #806b43;
+    font-size: 0.75rem;
+    letter-spacing: .12em;
+    margin-bottom: 0.75rem;
+}
+
+.journal-featured h3 {
+    font-size: clamp(1.4375rem, 3vw, 2rem);
+    line-height: 1.3;
+    margin: 0 0 0.875rem;
+}
+
+.journal-featured p {
+    max-width: 53.125rem;
+    color: #444444;
+    line-height: 1.7;
+}
+
+.journal-featured .muted {
+    font-size: 0.75rem;
+    margin-top: 1rem;
+}
+
+.journal-featured .go {
+    display: inline-block;
+    margin-top: 0.625rem;
+    color: var(--green);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   18. LISTINGS
+===================================================== */
+
+.list {
+    display: grid;
+    gap: 0;
+}
+
+.list-item {
+    background: transparent;
+    border: 0;
+    border-top: 1px solid var(--line);
+    border-radius: 0;
+    padding: 1.0625rem 0;
+}
+
+.list-item strong {
+    display: block;
+    font-size: 1.1875rem;
+}
+
+.list-item span {
+    font-size: 0.75rem;
+    color: var(--muted);
+}
+
+
+/* =====================================================
+   19. NOTICES AND DISCLAIMERS
+===================================================== */
+
+.notice {
+    border-left: 3px solid var(--gold);
+    background: var(--soft);
+    padding: 0.9375rem 1.1875rem;
+    border-radius: 0;
+    color: #444444;
+    font-size: 0.875rem;
+    margin: 1.375rem 0;
+}
+
+
+/* =====================================================
+   20. CALCULATORS AND TOOLS
+===================================================== */
+
+.tool {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    padding: 1.5rem;
+    border-radius: 2px;
+    max-width: 42.5rem;
+}
+
+.fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.875rem;
+}
+
+.field label {
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    margin-bottom: 0.375rem;
+}
+
+.field input,
+.field select {
+    width: 100%;
+    padding: 0.6875rem;
+    border: 1px solid #c9c9c9;
+    border-radius: 2px;
+    background: #ffffff;
+}
+
+.result {
+    background: #f1f3ef;
+    padding: 1rem;
+    border-radius: 2px;
+    margin-top: 0.9375rem;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   21. PRACTICE QUESTIONS
+===================================================== */
+
+.question {
+    padding: 1.125rem 0;
+    background: transparent;
+    border: 0;
+    border-top: 1px solid var(--line);
+    border-radius: 0;
+    margin: 0.875rem 0;
+}
+
+.question label {
+    display: block;
+    margin: 0.5rem 0;
+    font-size: 0.9375rem;
+}
+
+
+/* =====================================================
+   22. TABLES
+===================================================== */
+
+.cr-section {
+    margin-top: 2.1875rem;
+    padding: 1.5rem;
+    background: var(--soft);
+    border-radius: 2px;
+    border: 1px solid var(--line);
+}
+
+.cr-wrap {
+    max-width: 100%;
+    margin-inline: auto;
+}
+
+.cr-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 1.25rem 0;
+}
+
+.cr-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+.cr-table th,
+.cr-table td {
+    padding: 0.75rem 0.875rem;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--line);
+}
+
+.cr-table th {
+    background: #ededeb;
+    color: var(--ink);
+}
+
+
+/* =====================================================
+   23. COMMENTS AND GISCUS
+===================================================== */
+
+.comments-section {
+    padding: 2.625rem 1.5rem;
+    background: #f7f7f5;
+    border-top: 1px solid var(--line);
+    margin-top: 2.1875rem;
+}
+
+.comments-panel,
+.editorial-comments {
+    max-width: 47.5rem;
+    margin-inline: auto;
+}
+
+.comments-panel {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    padding: 1.375rem;
+}
+
+.comments-panel h2,
+.editorial-comments h2 {
+    font-size: 1.875rem;
+    margin: 0 0 0.625rem;
+}
+
+.comments-note,
+.editorial-comments > p {
+    color: #666666;
+    font-size: 0.875rem;
+    line-height: 1.7;
+    margin-bottom: 1.25rem;
+}
+
+.giscus {
+    min-height: 5.625rem;
+}
+
+.comment-setup {
+    font-size: 0.8125rem;
+    color: var(--muted);
+    background: var(--soft);
+    padding: 0.8125rem;
+}
+
+
+/* =====================================================
+   24. VISITOR COUNTER
+===================================================== */
+
+.visitor-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4375rem;
+    border: 1px solid #ffffff45;
+    border-radius: 2px;
+    padding: 0.375rem 0.6875rem;
+    font-size: 0.875rem;
+    color: #dddddd;
+}
+
+.visitor-pill strong {
+    color: #ffffff;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* =====================================================
+   25. FOOTER
+===================================================== */
+
+.footer {
+    background: var(--deep);
+    color: #eeeeee;
+    padding: 2.125rem 0 1.125rem;
+    margin-top: 2.8125rem;
+}
+
+.footer .brand {
+    color: #ffffff;
+}
+
+.footer .brand small {
+    color: #9eb3a8;
+}
+
+.footer p {
+    color: #bbbbbb;
+    max-width: 22.5rem;
+    font-size: 1.0625rem;
+    line-height: 1.8;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 2.1875rem;
+    padding-bottom: 1.5625rem;
+    border-bottom: 1px solid #ffffff30;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 0.5625rem 1.5rem;
+    font-size: 1.0625rem;
+    color: #dddddd;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 1.25rem;
+    padding-top: 1.125rem;
+    font-size: 0.875rem;
+    line-height: 1.7;
+    color: #aaaaaa;
+}
+
+
+/* =====================================================
+   26. TABLET RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .links {
+        gap: 0.75rem;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero-grid {
+        gap: 1.875rem;
+    }
+}
+
+
+/* =====================================================
+   27. MOBILE RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .wrap {
+        width: calc(100% - 2rem);
+    }
+
+    /* Top bar */
+
+    .topbar .wrap {
+        font-size: 0.8125rem;
+        gap: 0.625rem;
+    }
+
+    /* Header */
+
+    .nav {
+        min-height: 4.125rem;
+    }
+
+    .brand {
+        font-size: 1.5rem;
+    }
+
+    .brand img {
+        width: 2.375rem;
+        height: 2.375rem;
+    }
+
+    .brand small {
+        font-size: 0.625rem;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .links {
+        display: none;
+        position: absolute;
+        top: 4.125rem;
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        padding: 0.75rem 1.375rem 1.125rem;
+        border-bottom: 1px solid #222222;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+    }
+
+    .links a {
+        width: 100%;
+        padding: 0.6875rem 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 1.0625rem;
+    }
+
+    .links.open {
+        display: flex;
+    }
+
+    /* Homepage hero */
+
+    .hero {
+        padding: 3.4375rem 0 3.75rem;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 1.875rem;
+    }
+
+    .hero h1 {
+        font-size: 2.6875rem;
+    }
+
+    .hero-grid > div:first-child > p:not([style]) {
+        font-size: 1.0625rem;
+    }
+
+    .hero-art img {
+        max-width: 11.875rem;
+    }
+
+    .hero-actions {
+        gap: 0.625rem;
+    }
+
+    .hero-actions .btn {
+        font-size: 1rem;
+        padding: 0.875rem 1.25rem;
+    }
+
+    /* General sections */
+
+    .section {
+        padding: 2.625rem 0;
+    }
+
+    .section-head {
+        display: block;
+        margin-bottom: 1.5rem;
+    }
+
+    .section-head p {
+        margin-top: 0.625rem;
+    }
+
+    .section-head h2 {
+        font-size: 1.875rem;
+    }
+
+    /* Knowledge areas */
+
+    .focus-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .focus-card {
+        padding: 1.5625rem 0;
+    }
+
+    .focus-card h3 {
+        font-size: 1.5625rem;
+    }
+
+    /* Practice area */
+
+    .practice-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .practice-grid .card,
+    .practice-grid .card:not(:first-child) {
+        border-right: none;
+        border-bottom: 1px solid var(--line);
+        padding: 1.5rem 0;
+    }
+
+    .practice-grid .card:last-child {
+        border-bottom: none;
+    }
+
+    /* Philosophy */
+
+    .dark .home-note {
+        padding: 0.9375rem 0;
+    }
+
+    .dark .page-title {
+        font-size: 2.125rem;
+    }
+
+    .dark .home-note p {
+        font-size: 1rem;
+    }
+
+    /* General page headers */
+
+    .page-hero {
+        padding: 1.75rem 0 1.5rem;
+    }
+
+    .page-hero .page-title {
+        font-size: 2.25rem;
+    }
+
+    /* Editorial articles */
+
+    .section .prose {
+        font-size: 1.0625rem;
+        line-height: 1.75;
+    }
+
+    .prose h2 {
+        font-size: 1.625rem;
+        margin-top: 2.5rem;
+    }
+
+    .prose h3 {
+        font-size: 1.25rem;
+    }
+
+    .opening-paragraph {
+        font-size: 1.25rem;
+    }
+
+    .editorial-quote {
+        font-size: 1.4375rem;
+        padding-left: 1.1875rem;
+    }
+
+    .journal-featured {
+        padding: 1.25rem;
+    }
+
+    /* Tools */
+
+    .fields {
+        grid-template-columns: 1fr;
+    }
+
+    .tool {
+        padding: 1.125rem;
+    }
+
+    /* Tables */
+
+    .cr-section {
+        padding: 1rem;
+    }
+
+    .cr-table {
+        min-width: 36.25rem;
+    }
+
+    /* Comments */
+
+    .comments-section {
+        padding: 2.125rem 1rem;
+    }
+
+    .comments-panel {
+        padding: 1rem;
+    }
+
+    /* Footer */
+
+    .footer-top,
+    .footer-bottom {
+        display: block;
+    }
+
+    .footer-links {
+        margin-top: 1.25rem;
+        font-size: 1rem;
+    }
+
+    .footer p {
+        font-size: 1rem;
+    }
+
+    .footer-bottom > * {
+        margin-top: 0.625rem;
+    }
+}
+
+
+/* =====================================================
+   28. ACCESSIBILITY
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+/* =====================================================
+   THE RISK JOURNAL — ARTICLE-SPECIFIC STYLES
+===================================================== */
+
+/* Article masthead */
+
+.editorial-masthead {
+    max-width: 68.75rem;
+    margin: 0 auto;
+    padding: 1.875rem 1.5rem 1.25rem;
+    text-align: center;
+}
+
+.editorial-brand {
+    font-size: 1.8125rem;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    color: var(--ink);
+}
+
+.editorial-tagline {
+    margin-top: 0.3125rem;
+    font-size: 0.625rem;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+.editorial-masthead-rule {
+    border: 0;
+    border-top: 4px solid #222;
+    margin: 1.25rem 0 0;
+}
+
+/* Article headline */
+
+.editorial-hero {
+    max-width: 65rem;
+    margin: auto;
+    padding: 2.625rem 1.5rem 2rem;
+    text-align: center;
+}
+
+.editorial-category {
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #555;
+    margin-bottom: 1.375rem;
+}
+
+.editorial-title {
+    max-width: 59.375rem;
+    margin: 0 auto;
+    font-size: clamp(2.25rem, 5.3vw, 3.875rem);
+    line-height: 1.08;
+    letter-spacing: -1.8px;
+    font-weight: 700;
+    color: #151515;
+}
+
+.editorial-subtitle {
+    max-width: 47.5rem;
+    margin: 1.375rem auto 0;
+    font-size: clamp(1.125rem, 2.2vw, 1.4375rem);
+    line-height: 1.5;
+    color: #626262;
+}
+
+.editorial-meta {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.625rem 1.375rem;
+    margin-top: 1.625rem;
+    padding: 1.0625rem 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    font-size: 0.6875rem;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: .7px;
+}
+
+/* Breadcrumb */
+
+.editorial-crumb {
+    max-width: 68.75rem;
+    margin: 0 auto;
+    padding: 0.9375rem 1.5rem 0;
+    font-size: 0.75rem;
+    color: #777;
+}
+
+.editorial-crumb a {
+    color: #555;
+    text-decoration: none;
+}
+
+.editorial-crumb a:hover {
+    text-decoration: underline;
+}
+
+/* Article layout */
+
+.editorial-body {
+    max-width: 70rem;
+    margin: auto;
+    padding: 1.25rem 1.5rem 3.75rem;
+}
+
+/* Disclaimer */
+
+.editorial-disclaimer {
+    max-width: 47.5rem;
+    margin: 0 auto 3rem;
+    padding: 1.0625rem 1.25rem;
+    background: var(--soft);
+    border-left: 3px solid #555;
+    font-size: 0.8125rem;
+    line-height: 1.7;
+    color: #444;
+}
+
+.editorial-disclaimer strong {
+    display: block;
+    margin-bottom: 0.3125rem;
+    color: #222;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+}
+
+.editorial-disclaimer p {
+    margin: 0;
+}
+
+/* Main reading column */
+
+.editorial-content {
+    max-width: 45rem;
+    margin: auto;
+    font-size: 1.1875rem;
+    line-height: 1.78;
+    color: #262626;
+}
+
+.editorial-content p {
+    margin: 0 0 1.375rem;
+}
+
+.editorial-content h2 {
+    margin: 3.875rem 0 1.375rem;
+    padding-top: 1.0625rem;
+    border-top: 1px solid var(--line);
+    font-size: 1.9375rem;
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -.5px;
+    color: var(--ink);
+}
+
+.editorial-content h3 {
+    margin: 2.125rem 0 0.875rem;
+    font-size: 1.4375rem;
+    line-height: 1.3;
+    font-weight: 700;
+    color: #242424;
+}
+
+.editorial-content ul,
+.editorial-content ol {
+    margin: 0.75rem 0 1.75rem;
+    padding-left: 1.6875rem;
+}
+
+.editorial-content li {
+    margin-bottom: 0.75rem;
+    padding-left: 4px;
+    line-height: 1.7;
+}
+
+.editorial-content strong {
+    color: var(--ink);
+}
+
+.editorial-content em {
+    color: #333;
+}
+
+.editorial-content a {
+    color: var(--green);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.editorial-content a:hover {
+    color: var(--green-dark);
+}
+
+/* Opening paragraph */
+
+.editorial-content .opening-paragraph {
+    font-size: 1.375rem;
+    line-height: 1.65;
+    color: #222;
+}
+
+.editorial-content .opening-paragraph:first-letter {
+    float: left;
+    font-size: 4.25rem;
+    line-height: .85;
+    padding: 0.5rem 0.5625rem 0 0;
+    font-weight: 700;
+}
+
+/* Pull quotes */
+
+.editorial-content .editorial-quote {
+    margin: 2.625rem 0;
+    padding: 1.4375rem 0 1.4375rem 1.6875rem;
+    border-left: 3px solid #252525;
+    font-size: 1.6875rem;
+    line-height: 1.42;
+    font-style: italic;
+    color: #303030;
+}
+
+.editorial-content .editorial-quote small {
+    display: block;
+    margin-top: 0.8125rem;
+    font-size: 0.625rem;
+    font-style: normal;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #777;
+}
+
+/* References */
+
+.editorial-references {
+    margin-top: 4.25rem;
+    padding: 1.75rem 0;
+    border-top: 4px solid #222;
+    border-bottom: 1px solid var(--line);
+}
+
+.editorial-references .reference-kicker {
+    font-size: 0.6875rem;
+    letter-spacing: 1.6px;
+    font-weight: 700;
+    color: #666;
+    text-transform: uppercase;
+}
+
+.editorial-references h2 {
+    margin: 0.75rem 0 1.5rem;
+    padding: 0;
+    border: 0;
+    font-size: 1.875rem;
+}
+
+.editorial-references ol {
+    padding-left: 1.5rem;
+}
+
+.editorial-references li {
+    margin-bottom: 1.125rem;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.editorial-note {
+    margin-top: 1.5625rem;
+    font-size: 0.75rem;
+    line-height: 1.7;
+    color: #777;
+}
+
+/* Article comments */
+
+.editorial-comments {
+    max-width: 47.5rem;
+    margin: auto;
+}
+
+.editorial-comments h2 {
+    font-size: 2rem;
+    margin-bottom: 0.625rem;
+}
+
+.editorial-comments > p {
+    color: #666;
+    font-size: 0.875rem;
+    line-height: 1.7;
+    margin-bottom: 1.5625rem;
+}
+
+/* Mobile article layout */
+
+@media (max-width: 700px) {
+
+    .editorial-masthead {
+        padding: 1.375rem 1rem 0.875rem;
+    }
+
+    .editorial-brand {
+        font-size: 1.5rem;
+    }
+
+    .editorial-hero {
+        padding: 1.875rem 1.1875rem 1.375rem;
+    }
+
+    .editorial-title {
+        font-size: 2.3125rem;
+        letter-spacing: -1px;
+    }
+
+    .editorial-subtitle {
+        font-size: 1.125rem;
+    }
+
+    .editorial-meta {
+        font-size: 0.625rem;
+        gap: 0.5625rem 0.8125rem;
+    }
+
+    .editorial-body {
+        padding: 0.9375rem 1.1875rem 2.5rem;
+    }
+
+    .editorial-disclaimer {
+        margin-bottom: 2.1875rem;
+        padding: 0.875rem 1rem;
+    }
+
+    .editorial-content {
+        font-size: 1.125rem;
+        line-height: 1.75;
+    }
+
+    .editorial-content h2 {
+        font-size: 1.6875rem;
+        margin-top: 3rem;
+    }
+
+    .editorial-content h3 {
+        font-size: 1.3125rem;
+    }
+
+    .editorial-content .opening-paragraph {
+        font-size: 1.25rem;
+    }
+
+    .editorial-content .editorial-quote {
+        font-size: 1.4375rem;
+        padding-left: 1.1875rem;
+        margin: 2rem 0;
+    }
+
+    .editorial-comments h2 {
+        font-size: 1.75rem;
+    }
+}
+
+/* Homepage-specific refinements */
+
+.hero-journal-btn {
+    background: transparent;
+    border: 1px solid #ffffff55;
+    font-size: 1.0625rem;
+}
+
+.hero-note {
+    font-size: 0.875rem;
+    color: #9db4aa;
+    margin-top: 1.25rem;
+}
+
+.footer-tagline {
+    color: #9eb3a8;
+}
+
+@media (max-width: 700px) {
+    .hero-journal-btn {
+        font-size: 1rem;
+    }
+}

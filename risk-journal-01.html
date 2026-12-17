@@ -1,0 +1,1446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- cm:seo -->
+<title>Is Credit Rating Becoming a Business of Selling Ratings Rather Than Assessing Risk? | Curious Munal</title>
+<meta name="description" content="A structural look at commercial incentives, analytical independence and the purpose of a credit rating.">
+<link rel="canonical" href="https://artificial-np-art.github.io/CuriousMunal/risk-journal-01.html">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:site_name" content="Curious Munal">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Is Credit Rating Becoming a Business of Selling Ratings Rather Than Assessing Risk? | Curious Munal">
+<meta property="og:description" content="A structural look at commercial incentives, analytical independence and the purpose of a credit rating.">
+<meta property="og:url" content="https://artificial-np-art.github.io/CuriousMunal/risk-journal-01.html">
+<meta property="og:image" content="https://artificial-np-art.github.io/CuriousMunal/assets/munal.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Is Credit Rating Becoming a Business of Selling Ratings Rather Than Assessing Risk? | Curious Munal">
+<meta name="twitter:description" content="A structural look at commercial incentives, analytical independence and the purpose of a credit rating.">
+<meta name="twitter:image" content="https://artificial-np-art.github.io/CuriousMunal/assets/munal.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://artificial-np-art.github.io/CuriousMunal/"}, {"@type": "ListItem", "position": 2, "name": "The Risk Journal", "item": "https://artificial-np-art.github.io/CuriousMunal/risk-journal.html"}, {"@type": "ListItem", "position": 3, "name": "Is Credit Rating Becoming a Business of Selling Ratings Rather Than Assessing Risk?", "item": "https://artificial-np-art.github.io/CuriousMunal/risk-journal-01.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Is Credit Rating Becoming a Business of Selling Ratings Rather Than Assessing Risk?", "description": "A structural look at commercial incentives, analytical independence and the purpose of a credit rating.", "image": "https://artificial-np-art.github.io/CuriousMunal/assets/munal.webp", "mainEntityOfPage": "https://artificial-np-art.github.io/CuriousMunal/risk-journal-01.html", "publisher": {"@type": "Organization", "name": "Curious Munal", "logo": {"@type": "ImageObject", "url": "https://artificial-np-art.github.io/CuriousMunal/assets/Logo.svg"}}}</script>
+<!-- /cm:seo -->
+
+<link rel="icon" href="assets/Logo.svg">
+<link rel="stylesheet" href="styles.css">
+
+<style>
+/* ========================================
+   THE RISK JOURNAL — EDITORIAL DESIGN
+======================================== */
+
+:root {
+  --editorial-ink: #171717;
+  --editorial-muted: #696969;
+  --editorial-rule: #d9d9d9;
+  --editorial-paper: #ffffff;
+  --editorial-soft: #f5f5f3;
+}
+
+/* Page foundation */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--editorial-paper);
+  color: var(--editorial-ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Compact website header */
+
+.topbar {
+  font-family: Arial, sans-serif;
+  font-size: 0.75rem;
+}
+
+header {
+  background: #fff;
+  border-bottom: 1px solid var(--editorial-rule);
+}
+
+header .brand {
+  font-family: Cambria, Georgia, serif;
+}
+
+header .links,
+header .nav-cta {
+  font-family: Arial, sans-serif;
+}
+
+/* Editorial masthead */
+
+.editorial-masthead {
+  max-width: 68.75rem;
+  margin: 0 auto;
+  padding: 1.875rem 1.5rem 1.25rem;
+  text-align: center;
+}
+
+.editorial-brand {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.8125rem;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  color: #171717;
+}
+
+.editorial-tagline {
+  margin-top: 0.3125rem;
+  font-family: Arial, sans-serif;
+  font-size: 0.625rem;
+  letter-spacing: 2px;
+  color: #666;
+}
+
+.editorial-masthead-rule {
+  border: 0;
+  border-top: 4px solid #222;
+  margin: 1.25rem 0 0;
+}
+
+/* Article heading */
+
+.editorial-hero {
+  max-width: 65rem;
+  margin: auto;
+  padding: 2.625rem 1.5rem 2rem;
+  text-align: center;
+}
+
+.editorial-category {
+  font-family: Arial, sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #555;
+  margin-bottom: 1.375rem;
+}
+
+.editorial-title {
+  max-width: 59.375rem;
+  margin: 0 auto;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.25rem, 5.3vw, 3.875rem);
+  line-height: 1.08;
+  letter-spacing: -1.8px;
+  font-weight: 700;
+  color: #151515;
+}
+
+.editorial-subtitle {
+  max-width: 47.5rem;
+  margin: 1.375rem auto 0;
+  font-family: Georgia, serif;
+  font-size: clamp(1.125rem, 2.2vw, 1.4375rem);
+  line-height: 1.5;
+  color: #626262;
+}
+
+.editorial-meta {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.625rem 1.375rem;
+  margin-top: 1.625rem;
+  padding: 1.0625rem 0;
+  border-top: 1px solid var(--editorial-rule);
+  border-bottom: 1px solid var(--editorial-rule);
+  font-family: Arial, sans-serif;
+  font-size: 0.6875rem;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: .7px;
+}
+
+/* Breadcrumb */
+
+.editorial-crumb {
+  max-width: 68.75rem;
+  margin: 0 auto;
+  padding: 0.9375rem 1.5rem 0;
+  font-family: Arial, sans-serif;
+  font-size: 0.75rem;
+  color: #777;
+}
+
+.editorial-crumb a {
+  color: #555;
+  text-decoration: none;
+}
+
+.editorial-crumb a:hover {
+  text-decoration: underline;
+}
+
+/* Article body */
+
+.editorial-body {
+  max-width: 70rem;
+  margin: auto;
+  padding: 1.25rem 1.5rem 3.75rem;
+}
+
+.editorial-disclaimer {
+  max-width: 47.5rem;
+  margin: 0 auto 3rem;
+  padding: 1.0625rem 1.25rem;
+  background: var(--editorial-soft);
+  border-left: 3px solid #555;
+  font-family: Arial, sans-serif;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: #444;
+}
+
+.editorial-disclaimer strong {
+  display: block;
+  margin-bottom: 0.3125rem;
+  color: #222;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: .8px;
+}
+
+.editorial-disclaimer p {
+  margin: 0;
+}
+
+/* Main reading column */
+
+.editorial-content {
+  max-width: 45rem;
+  margin: auto;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.1875rem;
+  line-height: 1.78;
+  color: #262626;
+}
+
+.editorial-content p {
+  margin: 0 0 1.375rem;
+}
+
+.editorial-content h2 {
+  margin: 3.875rem 0 1.375rem;
+  padding-top: 1.0625rem;
+  border-top: 1px solid var(--editorial-rule);
+  font-family: Georgia, serif;
+  font-size: 1.9375rem;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -.5px;
+  color: #171717;
+}
+
+.editorial-content h3 {
+  margin: 2.125rem 0 0.875rem;
+  font-family: Georgia, serif;
+  font-size: 1.4375rem;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #242424;
+}
+
+.editorial-content ul,
+.editorial-content ol {
+  margin: 0.75rem 0 1.75rem;
+  padding-left: 1.6875rem;
+}
+
+.editorial-content li {
+  margin-bottom: 0.75rem;
+  padding-left: 4px;
+  line-height: 1.7;
+}
+
+.editorial-content strong {
+  color: #171717;
+}
+
+.editorial-content em {
+  color: #333;
+}
+
+.editorial-content a {
+  color: #345d59;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.editorial-content a:hover {
+  color: #172f2c;
+}
+
+/* Opening paragraph and drop cap */
+
+.editorial-content .opening-paragraph {
+  font-size: 1.375rem;
+  line-height: 1.65;
+  color: #222;
+}
+
+.editorial-content .opening-paragraph:first-letter {
+  float: left;
+  font-size: 4.25rem;
+  line-height: .85;
+  padding: 0.5rem 0.5625rem 0 0;
+  font-weight: 700;
+}
+
+/* Editorial pull quotes */
+
+.editorial-quote {
+  margin: 2.625rem 0;
+  padding: 1.4375rem 0 1.4375rem 1.6875rem;
+  border-left: 3px solid #252525;
+  font-family: Georgia, serif;
+  font-size: 1.6875rem;
+  line-height: 1.42;
+  font-style: italic;
+  color: #303030;
+}
+
+.editorial-quote small {
+  display: block;
+  margin-top: 0.8125rem;
+  font-family: Arial, sans-serif;
+  font-size: 0.625rem;
+  font-style: normal;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #777;
+}
+
+/* Reference section */
+
+.editorial-references {
+  margin-top: 4.25rem;
+  padding: 1.75rem 0;
+  border-top: 4px solid #222;
+  border-bottom: 1px solid var(--editorial-rule);
+}
+
+.editorial-references .reference-kicker {
+  font-family: Arial, sans-serif;
+  font-size: 0.6875rem;
+  letter-spacing: 1.6px;
+  font-weight: 700;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.editorial-references h2 {
+  margin: 0.75rem 0 1.5rem;
+  padding: 0;
+  border: 0;
+  font-size: 1.875rem;
+}
+
+.editorial-references ol {
+  padding-left: 1.5rem;
+}
+
+.editorial-references li {
+  margin-bottom: 1.125rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.editorial-note {
+  margin-top: 1.5625rem;
+  font-family: Arial, sans-serif;
+  font-size: 0.75rem;
+  line-height: 1.7;
+  color: #777;
+}
+
+/* Article discussion */
+
+.comments-section {
+  padding: 3.125rem 1.5rem;
+  background: #f7f7f5;
+  border-top: 1px solid var(--editorial-rule);
+}
+
+.editorial-comments {
+  max-width: 47.5rem;
+  margin: auto;
+}
+
+.editorial-comments h2 {
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  margin-bottom: 0.625rem;
+}
+
+.editorial-comments > p {
+  color: #666;
+  font-family: Arial, sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  margin-bottom: 1.5625rem;
+}
+
+/* Footer */
+
+footer {
+  font-family: Arial, sans-serif;
+}
+
+/* Mobile */
+
+@media(max-width:700px) {
+
+  .editorial-masthead {
+    padding: 1.375rem 1rem 0.875rem;
+  }
+
+  .editorial-brand {
+    font-size: 1.5rem;
+  }
+
+  .editorial-hero {
+    padding: 1.875rem 1.1875rem 1.375rem;
+  }
+
+  .editorial-title {
+    font-size: 2.3125rem;
+    letter-spacing: -1px;
+  }
+
+  .editorial-subtitle {
+    font-size: 1.125rem;
+  }
+
+  .editorial-meta {
+    font-size: 0.625rem;
+    gap: 0.5625rem 0.8125rem;
+  }
+
+  .editorial-body {
+    padding: 0.9375rem 1.1875rem 2.5rem;
+  }
+
+  .editorial-disclaimer {
+    margin-bottom: 2.1875rem;
+    padding: 0.875rem 1rem;
+  }
+
+  .editorial-content {
+    font-size: 1.125rem;
+    line-height: 1.75;
+  }
+
+  .editorial-content h2 {
+    font-size: 1.6875rem;
+    margin-top: 3rem;
+  }
+
+  .editorial-content h3 {
+    font-size: 1.3125rem;
+  }
+
+  .editorial-content .opening-paragraph {
+    font-size: 1.25rem;
+  }
+
+  .editorial-quote {
+    font-size: 1.4375rem;
+    padding-left: 1.1875rem;
+    margin: 2rem 0;
+  }
+
+  .comments-section {
+    padding: 2.375rem 1.1875rem;
+  }
+}
+
+/* Reduced motion preference */
+
+@media(prefers-reduced-motion:reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
+<link rel="stylesheet" href="nyt.css">
+</head>
+
+<body>
+
+<!-- Website information bar -->
+
+<div class="topbar">
+  <div class="wrap">
+    <span>A free space to build financial understanding</span>
+    <span>Independent learning · Global perspective · <a href="nepal-finance.html">Nepal insight</a></span>
+  </div>
+</div>
+
+<!-- Main navigation -->
+
+<!-- cm:header -->
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header><div class="wrap nav"><a class="brand" href="index.html" aria-label="Curious Munal, home"><img src="assets/Logo.svg" alt=""><span>Curious&nbsp;Munal<small>QUESTION. LEARN. UNDERSTAND.</small></span></a>
+<nav class="links" aria-label="Main"><a href="risk-journal.html" class="active">The Risk Journal</a><a href="credit-rating.html">Credit Rating</a><a href="credit-risk.html">Credit Risk</a><a href="microeconomics.html">Microeconomics</a><a href="learn.html">Learning Centre</a><div class="dd"><a href="practice.html">Knowledge Hub</a><div class="dd-menu"><a href="quizzes.html">Quizzes</a><a href="tools.html">Calculators</a><a href="case-studies.html">Case studies</a><a href="glossary.html">Glossary</a></div></div><a href="nepal-finance.html">Nepal</a><a href="about.html">About</a></nav>
+<button class="menu" aria-label="Menu" aria-expanded="false">☰</button></div></header>
+<!-- /cm:header -->
+
+<main id="main-content">
+
+<!-- Editorial masthead -->
+
+<div class="editorial-masthead">
+
+  <div class="editorial-brand">THE RISK JOURNAL</div>
+
+  <div class="editorial-tagline">
+    QUESTION THE SYSTEM. UNDERSTAND THE RISK.
+  </div>
+
+  <hr class="editorial-masthead-rule">
+
+</div>
+
+<!-- Breadcrumb -->
+
+<div class="editorial-crumb">
+  <a href="index.html">Home</a> /
+  <a href="risk-journal.html">The Risk Journal</a> /
+  Article 01
+</div>
+
+<!-- Article headline -->
+
+<section class="editorial-hero">
+
+  <div class="editorial-category">
+    Credit Rating · Financial Markets · Institutional Independence
+  </div>
+
+  <h1 class="editorial-title">
+    Is Credit Rating Becoming a Business of Selling Ratings Rather Than Assessing Risk?
+  </h1>
+
+  <p class="editorial-subtitle">
+    A structural look at commercial incentives, analytical independence and the purpose of a credit rating.
+  </p>
+
+  <div class="editorial-meta">
+    <span>The Risk Journal</span>
+    <span>Article 01</span>
+    <span>Independent Analysis</span>
+  </div>
+
+</section><figure class="cm-banner cm-lead"><img src="assets/credit-rating.webp" alt="Pen sketch of a rating dial from AAA to B beside scales of justice and a growth chart" width="1000" height="562"><figcaption>A rating scale runs from AAA, the strongest, downwards.</figcaption></figure>
+
+<!-- Article body -->
+
+<article class="editorial-body">
+
+  <div class="editorial-disclaimer">
+
+    <strong>An independent analytical perspective</strong>
+
+    <p>
+      This article examines structural questions about the credit rating
+      industry. It does not allege misconduct by any credit rating agency,
+      issuer, regulator or individual. The views expressed are the author's
+      own and do not represent any employer, institution or client.
+      Nothing here is investment advice, a rating opinion or a legal or
+      regulatory compliance assessment.
+    </p>
+
+  </div>
+
+  <div class="editorial-content">
+
+    <!-- 1 -->
+
+    <h2>1. The uncomfortable question</h2>
+
+    <p class="opening-paragraph">
+      What exactly is a credit rating agency selling?
+    </p>
+
+    <p>
+      On paper, the answer is straightforward: an independent opinion on
+      credit risk. Investors rely on ratings to gauge the relative
+      likelihood that an issuer will meet its financial obligations.
+      Issuers use them to communicate their credit profile to the market.
+      Regulators may also build ratings into wider market frameworks.
+    </p>
+
+    <p>
+      The economics, however, complicate the picture. Under the issuer-pays
+      model, the entity being assessed generally pays for the assessment.
+      A rating is therefore used by one group, investors, and funded by
+      another, issuers.
+    </p>
+
+    <p>
+      That arrangement does not automatically compromise independence.
+      It does create a structural tension that deserves continuous scrutiny:
+      can an organisation remain fully independent when its revenue depends
+      on the entities whose creditworthiness it evaluates?
+    </p>
+
+    <p>
+      The test is not only whether a rating turns out to be right. It is
+      whether the process that produced it is sufficiently insulated from
+      commercial pressure, and whether an outside observer can see that
+      insulation at work.
+    </p>
+
+    <h3>How the issuer-pays model works</h3>
+
+    <ul>
+      <li>
+        <strong>Issuer:</strong> Seeks an independent credit assessment
+        and pays the fee.
+      </li>
+      <li>
+        <strong>Credit rating agency:</strong> Receives the fee and
+        conducts the assessment.
+      </li>
+      <li>
+        <strong>Rating opinion:</strong> Communicates a view on relative
+        credit risk.
+      </li>
+      <li>
+        <strong>Investors and market participants:</strong> Use the rating
+        as one input, not a substitute for their own judgement.
+      </li>
+    </ul>
+
+    <p>
+      Commercial relationship and analytical responsibility sit within
+      one institution. That is not a flaw in itself, but it is exactly
+      why governance matters.
+    </p>
+
+    <!-- 2 -->
+
+    <h2>2. The issuer-pays model: a structural tension</h2>
+
+    <p>
+      The issuer-pays model emerged partly because investors could otherwise
+      benefit from rating information without paying for its production.
+      Issuer funding supports wide public access to ratings and sustains
+      the analytical infrastructure the industry requires.
+    </p>
+
+    <p>
+      But the model also embeds a potential conflict of interest. The
+      agency's commercial relationship is with the issuer, while the
+      rating's broader value accrues to investors and the financial system.
+    </p>
+
+    <p>
+      These interests are not inherently opposed. An issuer benefits from
+      a credible rating, and an agency benefits from market confidence.
+      The tension arises when commercial considerations could influence
+      analytical decisions, whether directly or indirectly.
+    </p>
+
+    <h3>How commercial pressure could reach analytical decisions</h3>
+
+    <ul>
+      <li>
+        <strong>Commercial dependence:</strong> Revenue depends on retaining
+        existing mandates and attracting new clients.
+      </li>
+      <li>
+        <strong>Organisational pressure:</strong> Client retention and
+        revenue targets become important business considerations.
+      </li>
+      <li>
+        <strong>Potential analytical influence:</strong> Challenge,
+        escalation or informal pressure may shape the analytical environment.
+      </li>
+      <li>
+        <strong>Risk to perceived independence:</strong> Even without an
+        altered rating, confidence in the process may weaken.
+      </li>
+    </ul>
+
+    <p>
+      These are possible channels of influence, not a claim that influence
+      occurs in any particular agency.
+    </p>
+
+    <!-- 3 -->
+
+    <h2>3. When competition cuts both ways</h2>
+
+    <p>
+      Competition is generally healthy. It can spur innovation, improve
+      service quality, raise efficiency and make markets more responsive.
+    </p>
+
+    <p>
+      Rating markets have a distinctive feature, however. Where issuers
+      can choose among providers, commercial incentives can create pressure
+      to retain mandates. The concern is not competition itself but what
+      it rewards: analytical quality, or the expectation of a more
+      favourable outcome.
+    </p>
+
+    <p>
+      An agency should compete on the quality, consistency and credibility
+      of its analysis. It should never need to compete on the rating level
+      it assigns.
+    </p>
+
+    <!-- 4 -->
+
+    <h2>4. What does the empirical research say?</h2>
+
+    <p>
+      Academic researchers have tested whether commercial incentives and
+      competition affect rating outcomes. The evidence is informative,
+      but each study must be read within the market, period and research
+      design it examines.
+    </p>
+
+    <h3>Baghai and Becker (2018)</h3>
+
+    <p>
+      Their study, <em>Non-rating revenue and conflicts of interest</em>,
+      uses data from Indian credit rating agencies. It finds that an
+      issuer is rated, on average, about 0.3 notches higher by an agency
+      it has hired for non-rating services than by agencies it has not
+      hired for such services.
+    </p>
+
+    <p>
+      It also finds that, within rating categories, default rates are
+      higher among issuers that paid for non-rating services, and that
+      both effects grow with the amount paid.
+    </p>
+
+    <p>
+      The finding concerns non-rating services. It should not imply
+      that ordinary rating fees alone cause inflated ratings.
+    </p>
+
+    <p>
+      <a href="https://doi.org/10.1016/j.jfineco.2017.10.004"
+         target="_blank" rel="noopener noreferrer">
+        Read the research paper ↗
+      </a>
+    </p>
+
+    <h3>Becker and Milbourn (2011)</h3>
+
+    <p>
+      Their study, <em>How did increased competition affect credit
+      ratings?</em>, examines the material entry of Fitch as a third
+      major competitor in the United States corporate ratings market.
+    </p>
+
+    <p>
+      It finds that the increase in competition coincided with weaker
+      rating quality among incumbents: rating levels rose, the correlation
+      between ratings and market-implied yields fell, and the ability of
+      ratings to predict default deteriorated.
+    </p>
+
+    <p>
+      These results relate to one market and one research design. They
+      are not a universal verdict on competition in every rating market,
+      and the authors themselves offer several possible explanations.
+    </p>
+
+    <p>
+      <a href="https://doi.org/10.1016/j.jfineco.2011.03.012"
+         target="_blank" rel="noopener noreferrer">
+        Read the research paper ↗
+      </a>
+    </p>
+
+    <!-- 5 -->
+
+    <h2>5. Can an issuer buy a better rating?</h2>
+
+    <p>
+      The question needs careful framing. An issuer pays for a rating
+      service, and what that payment should buy is an independent
+      assessment, not a predetermined outcome.
+    </p>
+
+    <p>
+      That distinction is fundamental. An agency must be able to reach
+      an unfavourable conclusion even when the issuer disagrees,
+      challenges the analysis or considers ending the mandate.
+    </p>
+
+    <h3>Three areas deserve particular attention</h3>
+
+    <ul>
+      <li>
+        <strong>Payment:</strong> Does the fee compensate analytical
+        work, or could the commercial relationship create expectations
+        about the outcome?
+      </li>
+      <li>
+        <strong>Challenge:</strong> Can issuers provide additional
+        information and challenge factual errors without exerting
+        pressure on analytical judgement?
+      </li>
+      <li>
+        <strong>Influence:</strong> Are commercial personnel prevented
+        from influencing rating decisions or the deliberations of
+        rating committees?
+      </li>
+    </ul>
+
+    <p>
+      An issuer should have the opportunity to correct facts and explain
+      its position. It should not have the authority to determine the
+      analytical conclusion.
+    </p>
+
+    <blockquote class="editorial-quote">
+      An issuer should be able to challenge the information.
+      It should never be able to purchase the conclusion.
+      <small>The Risk Journal · Analytical perspective</small>
+    </blockquote>
+
+    <!-- 6 -->
+
+    <h2>6. The Nepal perspective: independence in a small market</h2>
+
+    <p>
+      Nepal's credit rating industry operates within a developing capital
+      market. Compared with larger financial centres, it has a relatively
+      small pool of issuers, a limited number of rating agencies and a
+      narrower base of institutional participants. In such an environment,
+      commercial relationships, market concentration and repeated
+      interactions can carry greater weight.
+    </p>
+
+    <p>
+      The issuer-pays model is a feature of the global industry, but its
+      implications may be sharper in a smaller market. When the pool of
+      potential mandates is limited, the loss of an individual client may
+      have greater commercial significance. Dependence on a concentrated
+      client base can therefore create incentives that require deliberate
+      management.
+    </p>
+
+    <p>
+      These characteristics do not establish that an agency operating in
+      Nepal compromises its independence. Rather, they make the design and
+      practical effectiveness of safeguards particularly important.
+      Transparent processes, appropriate governance and a clear separation
+      of commercial and analytical responsibilities deserve close attention.
+    </p>
+
+    <h3>The analyst's position in a small market</h3>
+
+    <p>
+      The analyst's role is central to this discussion. Credit analysis
+      involves examining an issuer's financial position, understanding
+      its business and industry risks, assessing management quality,
+      challenging assumptions and evaluating its ability to meet financial
+      obligations. The resulting opinion must be based on evidence,
+      methodology and professional judgement.
+    </p>
+
+    <p>
+      However, analysts do not work in isolation. They operate within
+      institutions that must attract mandates, maintain client
+      relationships and generate sustainable revenue. In a small market,
+      these commercial realities can make the exercise of professional
+      judgement particularly sensitive.
+    </p>
+
+    <p>
+      An analyst may need to communicate an unfavourable assessment,
+      recommend a rating downgrade or challenge assumptions presented
+      by an issuer. Such conclusions may be commercially uncomfortable,
+      but they are inherent to the analytical responsibility. An issuer's
+      disagreement with an assessment does not, by itself, indicate that
+      the analysis is incorrect.
+    </p>
+
+    <blockquote class="editorial-quote">
+      Independence is not what a policy says. It is what an analyst
+      can still conclude when the client disagrees.
+      <small>The Risk Journal · Analyst perspective</small>
+    </blockquote>
+
+    <p>
+      The relevant question is whether analysts can exercise professional
+      scepticism, document their reasoning and communicate adverse
+      conclusions without inappropriate commercial considerations
+      influencing their work. Internal review and constructive challenge
+      are necessary parts of sound analysis. The concern arises when
+      commercial interests are allowed to shape the substance of
+      analytical judgement.
+    </p>
+
+    <h3>Indicators for examining revenue concentration</h3>
+
+    <p>
+      In a relatively small market, revenue concentration may be one
+      useful dimension for examining the commercial environment in
+      which rating agencies operate. Potential indicators include:
+    </p>
+
+    <ul>
+      <li>
+        <strong>Agency market share:</strong> Distribution of mandates
+        across agencies and the structure of market competition.
+      </li>
+      <li>
+        <strong>Largest-client dependence:</strong> Revenue contribution
+        of the largest issuer and the potential significance of that
+        relationship.
+      </li>
+      <li>
+        <strong>Top-five concentration:</strong> Combined revenue from
+        the five largest clients and dependence on a small group.
+      </li>
+      <li>
+        <strong>Client HHI:</strong> Concentration of revenue across
+        clients, providing a broader concentration measure.
+      </li>
+      <li>
+        <strong>Surveillance dependence:</strong> Reliance on recurring
+        surveillance revenue and its implications for revenue stability
+        and incentives.
+      </li>
+    </ul>
+
+    <p>
+      These are proposed analytical indicators, not findings about any
+      particular Nepalese rating agency. Their usefulness would depend
+      on the availability, consistency and comparability of the
+      underlying information.
+    </p>
+
+    <!-- 7 -->
+
+    <h2>7. The institutional architecture of independence</h2>
+
+    <p>
+      Individual professional integrity is important, but it cannot be
+      the sole foundation of independence. A rating agency needs an
+      institutional structure that clearly allocates commercial and
+      analytical responsibilities and protects rating decisions from
+      inappropriate influence.
+    </p>
+
+    <h3>Commercial responsibilities</h3>
+
+    <ul>
+      <li>Client relationships</li>
+      <li>Mandate acquisition</li>
+      <li>Fee administration</li>
+      <li>Business development</li>
+    </ul>
+
+    <h3>Analytical responsibilities</h3>
+
+    <ul>
+      <li>Credit risk assessment</li>
+      <li>Methodology application</li>
+      <li>Rating recommendations</li>
+      <li>Surveillance and review</li>
+      <li>Documentation of analytical reasoning and key assumptions</li>
+    </ul>
+
+    <p>
+      These functions may need to interact for operational reasons, but
+      their responsibilities should remain distinct. Commercial personnel
+      may communicate service requirements and administrative matters;
+      they should not determine analytical conclusions or direct the
+      deliberations of rating committees.
+    </p>
+
+    <p>
+      Rating committees should retain authority over analytical
+      deliberations and rating decisions, in accordance with the
+      applicable regulatory framework and each agency's governance
+      arrangements. Decisions should be supported by documented analysis,
+      established methodologies and appropriate review.
+    </p>
+
+    <p>
+      The effectiveness of this architecture depends on more than
+      organisational charts or written policies. It depends on whether
+      responsibilities are respected in practice, particularly when
+      commercial interests and analytical conclusions do not align.
+    </p>
+
+    <!-- 8 -->
+
+    <h2>8. Commercial viability is not the enemy of independence</h2>
+
+    <p>
+      A balanced discussion must recognise that rating agencies are
+      businesses. They need sustainable revenue to employ qualified
+      analysts, build research capability, maintain data and technology
+      infrastructure, conduct surveillance and meet regulatory obligations.
+    </p>
+
+    <p>
+      Without adequate resources, analytical quality can itself
+      deteriorate. Underinvestment in people, systems and controls
+      weakens the reliability of the rating process.
+    </p>
+
+    <p>
+      Nor does the issuer-pays model automatically imply compromised
+      judgement. A professionally managed agency can maintain strong
+      analytical independence while being paid by rated entities.
+    </p>
+
+    <p>
+      Alternative funding models may introduce their own conflicts and
+      limitations, and competition can also improve service quality and
+      encourage methodological innovation.
+    </p>
+
+    <p>
+      The objective, therefore, is not to eliminate commercial activity.
+      It is to ensure that commercial activity sustains analytical
+      capacity rather than influencing analytical judgement.
+    </p>
+
+    <!-- 9 -->
+
+    <h2>9. What should genuine independence look like?</h2>
+
+    <p>
+      Independence must be visible in institutional arrangements,
+      everyday decisions and organisational behaviour. Several
+      safeguards are particularly important.
+    </p>
+
+    <ul>
+      <li>
+        <strong>Separation of commercial and analytical roles:</strong>
+        Business development and fee negotiations should not determine
+        rating outcomes.
+      </li>
+      <li>
+        <strong>Independent rating committees:</strong> Decisions should
+        be based on documented analysis and established methodologies.
+      </li>
+      <li>
+        <strong>Appropriate employee incentives:</strong> Analyst
+        performance should be assessed on analytical quality, timeliness
+        and professional standards, not on client retention, rating
+        levels or commercial success.
+      </li>
+      <li>
+        <strong>Transparent methodologies and rationales:</strong>
+        Rating decisions should be supported by consistent analytical
+        reasoning.
+      </li>
+      <li>
+        <strong>Effective conflict controls:</strong> Potential conflicts
+        should be identified, disclosed where appropriate and managed.
+      </li>
+      <li>
+        <strong>Protection for analytical dissent:</strong> Analysts
+        should be able to express professional disagreement without
+        fear of commercial retaliation.
+      </li>
+    </ul>
+
+    <!-- 10 -->
+
+    <h2>10. A regulatory framework is necessary. Is it sufficient?</h2>
+
+    <p>
+      Nepal has a regulatory framework for credit rating activities.
+      The Credit Rating Regulations, 2068 were made by the Securities
+      Board of Nepal (SEBON) under Section 116 of the Securities Act,
+      2063, with the approval of the Government of Nepal, and have
+      since been amended.
+    </p>
+
+    <p>
+      Among other requirements, the Regulations provide that a company
+      must obtain SEBON authorisation before carrying on credit rating
+      business. They also prescribe circumstances in which specified
+      securities and instruments must obtain a credit rating before
+      public issuance, subject to the terms and conditions set out in
+      the Regulations.
+    </p>
+
+    <p>
+      Together, these provisions create a formal framework for rating
+      agencies and for the use of ratings in specified public issuances.
+      They are not proof that every safeguard works in practice:
+      a requirement and its implementation are related but distinct
+      questions.
+    </p>
+
+    <p>
+      Internationally, the IOSCO Code of Conduct Fundamentals for Credit
+      Rating Agencies offers a further reference point on organisational
+      independence, conflicts of interest and the management of
+      commercial relationships. Nepal's domestic framework is also
+      evolving: on 2 December 2026, SEBON submitted two proposed bills
+      on securities regulation to the Ministry of Finance. These remain
+      proposals and should not be treated as enacted law. Any assessment
+      of applicable requirements should refer to the current official
+      regulatory text.
+    </p>
+
+    <h3>Questions worth examining in the Nepalese context</h3>
+
+    <ul>
+      <li>
+        How are potential conflicts of interest identified, recorded
+        and managed?
+      </li>
+      <li>
+        How are commercial discussions kept separate from analytical
+        deliberations and rating decisions?
+      </li>
+      <li>
+        Can analysts challenge information and recommend unfavourable
+        rating actions without inappropriate pressure?
+      </li>
+      <li>
+        What role do rating committees, compliance functions and senior
+        management play in protecting the analytical process?
+      </li>
+      <li>
+        How is the effectiveness of written policies and internal
+        safeguards assessed in practice?
+      </li>
+      <li>
+        Are the existing institutional arrangements sufficiently
+        responsive to the characteristics of Nepal's relatively small
+        market?
+      </li>
+    </ul>
+
+    <p>
+      These are questions for examination, not findings of
+      non-compliance. Any assessment of a particular requirement or
+      institution should rely on the applicable regulatory text,
+      subsequent directions and the agency's own controls.
+    </p>
+
+    <!-- 11 -->
+
+    <h2>11. Regulation alone is not enough</h2>
+
+    <p>
+      Regulation establishes expectations, defines responsibilities and
+      provides mechanisms for oversight. It is an essential foundation
+      for institutional independence, but the existence of rules does
+      not automatically establish their effectiveness.
+    </p>
+
+    <p>
+      The practical test arises when an issuer disputes an analytical
+      conclusion, when a commercially important mandate is at risk or
+      when an unfavourable rating action creates institutional
+      discomfort. Whether established safeguards remain effective in
+      such circumstances is a question of implementation, governance
+      and organisational culture.
+    </p>
+
+    <p>
+      Formal compliance is the starting point. The more difficult
+      question is whether independence is consistently protected
+      when it matters most.
+    </p>
+
+    <!-- 12 -->
+
+    <h2>12. Beyond formal compliance: six practical tests</h2>
+
+    <p>
+      The strength of independence safeguards can be explored through
+      six practical questions:
+    </p>
+
+    <ul>
+      <li>
+        <strong>Decision authority:</strong> Who has the final authority
+        over rating decisions, and is that authority protected?
+      </li>
+      <li>
+        <strong>Commercial separation:</strong> Can business development
+        personnel influence rating recommendations or committee outcomes?
+      </li>
+      <li>
+        <strong>Analyst protection:</strong> Can analysts maintain an
+        unfavourable conclusion without fear of negative employment
+        consequences?
+      </li>
+      <li>
+        <strong>Client-loss response:</strong> Does the loss of a major
+        mandate trigger any reconsideration of analytical conclusions
+        or employee performance?
+      </li>
+      <li>
+        <strong>Independent challenge:</strong> Are internal reviews
+        and disagreements documented and resolved through analytical
+        processes?
+      </li>
+      <li>
+        <strong>External transparency:</strong> Can market participants
+        understand the agency's governance and conflict-management
+        framework?
+      </li>
+    </ul>
+
+    <h3>The difficult counterfactual</h3>
+
+    <p>
+      Consider a hypothetical: a significant issuer disputes an
+      analytical conclusion and signals that it may discontinue its
+      mandate. The rating committee maintains its position.
+    </p>
+
+    <p><strong>What happens next?</strong></p>
+
+    <ul>
+      <li>
+        Does the analyst face a negative performance assessment because
+        the client is dissatisfied?
+      </li>
+      <li>
+        Is the commercial team permitted to reopen the analytical
+        discussion?
+      </li>
+      <li>
+        Is the committee's decision preserved in the record?
+      </li>
+      <li>
+        Can compliance or another independent function examine whether
+        the process was followed?
+      </li>
+      <li>
+        Would the same process apply if the issuer were among the
+        agency's largest clients?
+      </li>
+    </ul>
+
+    <p>
+      The answers reveal more about institutional independence than
+      any policy statement. This is a hypothetical governance test,
+      not an allegation about any agency.
+    </p>
+
+    <!-- 13 -->
+
+    <h2>13. Where the debate stands</h2>
+
+    <p>
+      The relationship between commercial sustainability and analytical
+      independence remains one of the enduring questions in credit rating.
+      The issuer-pays model provides a way to fund ratings. It also raises
+      questions about how conflicts of interest are identified, managed
+      and kept separate from analytical judgement.
+    </p>
+
+    <p>
+      In Nepal, these questions deserve particular attention. A relatively
+      small market, a limited pool of issuers and the commercial importance
+      of individual mandates create an environment in which the practical
+      operation of independence safeguards merits examination. These
+      characteristics do not establish that independence is compromised,
+      nor do they demonstrate that existing safeguards are sufficient.
+      They identify areas that warrant closer consideration.
+    </p>
+
+    <p>
+      Nepal already has a regulatory framework, and that framework
+      continues to evolve. But the existence of regulatory requirements
+      is different from the question of how effectively independence
+      is protected in the day-to-day process of forming a rating opinion.
+    </p>
+
+    <p>
+      <strong>Which brings the discussion back to the analyst.</strong>
+    </p>
+
+    <p>
+      How much practical independence does an analyst exercise when
+      evaluating an issuer that is also a source of revenue for the
+      institution? How are disagreements with issuers resolved? Can
+      analysts challenge assumptions, identify adverse developments
+      and recommend unfavourable rating actions without inappropriate
+      pressure? And how are these safeguards tested beyond the existence
+      of written policies?
+    </p>
+
+    <p>
+      The questions extend to the wider market. Are regulatory and
+      institutional arrangements sufficiently responsive to the
+      characteristics of a relatively small market? How transparent
+      is the way conflicts are identified and managed? What roles
+      should rating committees, compliance functions, senior management
+      and regulators play? And how should investors assess the credibility
+      of a rating beyond the symbol itself?
+    </p>
+
+    <p>
+      These questions do not presume that the issuer-pays model is
+      inherently flawed, nor do they establish that the existing
+      regulatory framework is sufficient. They describe an issue that
+      merits continued examination by agencies, analysts, regulators,
+      issuers and investors alike.
+    </p>
+
+    <p>
+      Ultimately, the debate is not only about who pays for a rating.
+      It is about how an analytical opinion is formed, what safeguards
+      govern that process and whether analytical judgement remains
+      distinct from the commercial interests surrounding the assignment.
+    </p>
+
+    <p>
+      Perhaps the more useful question is not whether the issuer-pays
+      model is good or bad, but whether the institutions around it can
+      consistently protect the independence, credibility and integrity
+      that a credit rating is expected to represent.
+    </p>
+
+    <blockquote class="editorial-quote">
+      A rating is only as credible as the analyst's freedom to reach
+      an unwelcome conclusion.
+      <small>The Risk Journal · Closing observation</small>
+    </blockquote>
+
+    <!-- References -->
+
+    <section class="editorial-references">
+
+      <div class="reference-kicker">
+        References and further reading
+      </div>
+
+      <h2>Sources</h2>
+
+      <ol>
+
+        <li>
+          <strong>Securities Board of Nepal (SEBON).</strong>
+          <em>Credit Rating Regulations, 2068 (including First Amendment).</em>
+          <a href="https://sebon.gov.np/regulations?page=2"
+             target="_blank" rel="noopener noreferrer">
+            SEBON regulations page ↗
+          </a>
+        </li>
+
+        <li>
+          <strong>International Organization of Securities Commissions
+          (IOSCO).</strong>
+          <em>Code of Conduct Fundamentals for Credit Rating Agencies
+          (2015).</em>
+          <a href="https://www.iosco.org/library/pubdocs/pdf/IOSCOPD482.pdf"
+             target="_blank" rel="noopener noreferrer">
+            Read the IOSCO document ↗
+          </a>
+        </li>
+
+        <li>
+          <strong>Baghai, R. P., and Becker, B. (2018).</strong>
+          “Non-rating revenue and conflicts of interest.”
+          <em>Journal of Financial Economics, 127</em>(1), 94–112.
+          <a href="https://doi.org/10.1016/j.jfineco.2017.10.004"
+             target="_blank" rel="noopener noreferrer">
+            Read paper ↗
+          </a>
+        </li>
+
+        <li>
+          <strong>Becker, B., and Milbourn, T. (2011).</strong>
+          “How did increased competition affect credit ratings?”
+          <em>Journal of Financial Economics, 101</em>(3), 493–514.
+          <a href="https://doi.org/10.1016/j.jfineco.2011.03.012"
+             target="_blank" rel="noopener noreferrer">
+            Read paper ↗
+          </a>
+        </li>
+
+        <li>
+          <strong>ShareSansar.</strong>
+          “SEBON Submits Two New Bills to Modernize Nepal's Capital
+          Market Regulatory Framework” (2 December 2026).
+          News report; the bills are proposals, not enacted law.
+          <a href="https://www.sharesansar.com/newsdetail/sebon-submits-two-new-bills-to-modernize-nepals-capital-market-regulatory-framework-2026-12-02"
+             target="_blank" rel="noopener noreferrer">
+            Read the report ↗
+          </a>
+        </li>
+
+      </ol>
+
+      <p class="editorial-note">
+        Regulatory references reflect publicly available sources at the
+        time of writing and should be checked against the current official
+        consolidated text. This article is independent commentary, not
+        investment advice, a rating opinion, legal advice or a regulatory
+        compliance assessment.
+      </p>
+
+    </section>
+
+  </div>
+</article>
+
+<!-- Discussion -->
+
+<section class="comments-section">
+
+  <div class="editorial-comments">
+
+    <h2>Join the discussion</h2>
+
+    <p>
+      What do you think? How should credit rating agencies balance
+      commercial sustainability with analytical independence?
+    </p>
+
+    <div class="comments-panel">
+      <div class="giscus" data-comments></div>
+
+      <p class="comment-setup" data-comments-setup>
+        Join the discussion with your questions and perspectives.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- Footer -->
+
+<!-- cm:footer -->
+<footer class="footer"><div class="wrap">
+<div class="cm-foot-grid"><div class="cm-foot-about"><a class="brand" href="index.html"><img src="assets/Logo.svg" alt=""><span>Curious&nbsp;Munal<small class="footer-tagline">QUESTION. LEARN. UNDERSTAND.</small></span></a><p>An independent learning and knowledge platform exploring finance, credit risk, credit rating and economics.</p></div><nav aria-label="Read"><h2>Read</h2><a href="risk-journal.html">The Risk Journal</a><a href="research.html">Research and analysis</a><a href="markets.html">Markets</a><a href="nepal-finance.html">Nepal finance</a></nav><nav aria-label="Learn"><h2>Learn</h2><a href="learn.html">Learning Centre</a><a href="credit-rating.html">Credit Rating</a><a href="credit-risk.html">Credit Risk</a><a href="microeconomics.html">Microeconomics</a></nav><nav aria-label="Knowledge Hub"><h2>Knowledge Hub</h2><a href="quizzes.html">Quizzes</a><a href="tools.html">Calculators</a><a href="case-studies.html">Case studies</a><a href="glossary.html">Glossary</a></nav><nav aria-label="Curious Munal"><h2>Curious Munal</h2><a href="about.html">About</a><a href="contact.html">Contact</a><a href="search.html">Search</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></nav></div>
+<div class="footer-bottom"><span>© <span data-year>2026</span> Curious Munal. Educational content only, not investment, legal or credit-rating advice.</span><span class="visitor-pill">Visitors: <strong data-visitor-count>—</strong></span></div>
+</div></footer>
+<!-- /cm:footer -->
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+
+<script src="site.js"></script>
+</body>
+</html>
